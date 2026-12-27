@@ -13,7 +13,7 @@ const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=sw
 const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
 page.on('console', (m) => { const t = m.text(); if (!t.includes('GL Driver')) console.log('page:', t); });
 page.on('pageerror', (e) => console.log('ERR:', e.message));
-await page.goto(`http://localhost:8123/index.html?t=0${LANG ? '&lang=' + LANG : ''}${mode === 'thumb' ? '&thumb=1&pr=2' : ''}`);
+await page.goto(`http://localhost:8123/index.html?t=0${LANG ? '&lang=' + LANG : ''}${mode === 'thumb' || mode === 'layer' ? '&thumb=1&pr=2' : ''}`);
 await page.waitForFunction(() => window.ready === true, null, { timeout: 300000 });
 const grab = async (t) => {
   const url = await page.evaluate((t) => { window.renderAt(t); return document.querySelector('canvas').toDataURL('image/png'); }, t);
@@ -31,6 +31,13 @@ if (mode === 'info') {
   for (const v of rest.length ? rest : ['1']) {
     const url = await page.evaluate((v) => { window.renderThumb(+v); return document.querySelector('canvas').toDataURL('image/png'); }, v);
     fs.writeFileSync(`previews/thumb${v}.png`, Buffer.from(url.split(',')[1], 'base64'));
+  }
+} else if (mode === 'layer') {
+  fs.mkdirSync('previews', { recursive: true });
+  for (const v of rest) {
+    const [url, inf] = await page.evaluate((v) => { window.LAYER = null; window.renderLayer(v); return [document.querySelector('canvas').toDataURL('image/png'), window.LAYER]; }, v);
+    if (inf) fs.writeFileSync(`previews/layer_${v}.json`, JSON.stringify(inf));
+    fs.writeFileSync(`previews/layer_${v}.png`, Buffer.from(url.split(',')[1], 'base64'));
   }
 } else if (mode === 'stills') {
   fs.mkdirSync('previews', { recursive: true });

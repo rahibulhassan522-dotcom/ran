@@ -1,7 +1,7 @@
 // Part 10: that night, the shoebox.
 import { C, PL, props, show, use, prop, hold, cam, camOn, camBetween, talk, pocketFat, lookAt, headPos, PRE,
   V, ss, lerp, pulse, face, reach, reachWorld, blinkAt, walkPath, sitCross } from '../world.js';
-import { bedroom, blink, laugh, lieOnSide, pl } from './common.js';
+import { bedroom, blink, laugh, lieOnSide, lieOnBack, pl } from './common.js';
 import { floorSit, noteIn } from './p08.js';
 import { mk, cyl, M } from '../lib.js';
 
@@ -145,12 +145,13 @@ export default {
   } },
   '10.18': { pad: 1.6, f(c) {
     const b = night(c, { floor: true }); b.userData.lamp.intensity = 2.2; b.userData.setFloorNotes(6);
-    const h = floorSit(C.hero, -0.35, 0.45, Math.PI / 2 + 0.25); pocketFat(h, 0.2); face(h, { smile: 0.6 });
-    const kip = use(C.kipPJ, 0, 0, 0); lieOnSide(kip, 0.5, 0.17, 0.6, -Math.PI / 2 + 0.2);
+    const h = floorSit(C.hero, -0.35, 0.45, Math.PI / 2 - 0.85); pocketFat(h, 0.2); face(h, { smile: 0.6 });
+    const kip = use(C.kipPJ, 0, 0, 0); lieOnBack(kip, 0.55, 0.13, 0.75, 0);
+    reach(kip, 'L', V(0.06, kip.o.torsoH * 0.6, 0.14), V(1, 0, 1)); reach(kip, 'R', V(-0.06, kip.o.torsoH * 0.6, 0.14), V(-1, 0, 1));
     C.kipPJ.pjPocket.scale.set(1, 1, 2.5);
     face(kip, { smile: 0.4, blink: 1 });
     hold(props.notes[0], kip, 'R', 0, 0, 0); props.notes[0].scale.setScalar(1.3);
     lookAt(h, headPos(kip), 0.8);
-    cam([0.3, 1.45, 2.2], [0.4, 0.2, 0.5], 44, 0.25, c.k);
+    cam([0.15, 1.6, 1.9], [0.4, 0.15, 0.55], 44, 0.25, c.k);
   } },
 };

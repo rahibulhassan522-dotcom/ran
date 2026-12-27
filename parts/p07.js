@@ -60,7 +60,7 @@ export default {
   '7.3': { pad: 0.4, f(c) {
     const s = corridor(c);
     talk(c, s.b, { smile: 0.4 }); lookAt(s.b, headPos(s.hero), 1); face(s.hero, { smile: 0.8 });
-    camBetween(s.hero, s.b, { d: 2.0, yaw: -0.3, fov: 42, k: c.k });
+    cam([0.9, 1.4, 9.6], [-1.1, 1.0, 10.9], 46, 0.12, c.k);
   } },
   '7.4': { pad: 0.5, f(c) {
     const s = corridor(c);

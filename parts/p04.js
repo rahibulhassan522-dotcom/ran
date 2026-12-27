@@ -45,7 +45,8 @@ export default {
   '4.4': { pad: 0.5, f(c) {
     const s = breakfast(c, { pour: ss(0.3, 0.8, c.t) * (1 - ss(1.7, 2.1, c.t)) });
     face(s.mom, { smile: 1 }); face(s.h, { smile: 1 }); pocketFat(s.h, 0.25);
-    camBetween(s.h, s.mom, { d: 1.8, yaw: -0.3, fov: 42, k: c.k });
+    reach(s.h, 'R', V(-0.1, 0.25, 0.3), V(-1, -0.5, 0));
+    cam([0.95, 1.45, 0.05], [0.3, 0.88, 1.0], 44, 0.1, c.k);
   } },
   // classroom
   '4.5': { pad: 0.3, f(c) {
@@ -78,7 +79,7 @@ export default {
     lookAt(s.lund, headPos(s.hero), 1); face(s.lund, { smile: 0, brow: 0.5 });
     tapLips(s.hero, c.t, PRE + 0.12, 2, 0.3); noteDrop(s.hero, c.t, PRE + 0.7);
     face(s.hero, { smile: 0, wide: 0.6 }); face(s.dani, { smile: 1 });
-    camOn(s.hero, { d: 1.4, yaw: -0.2, fov: 40, k: c.k });
+    cam([0.62, 1.2, -0.55], headPos(s.hero).add(V(0, -0.08, 0)).toArray(), 42, 0.08, c.k);
   } },
   '4.9': { pad: 0.4, f(c) {
     const s = classroom(c, { lundAt: [-0.2, -3.1], lundYaw: Math.PI });
@@ -86,7 +87,7 @@ export default {
     face(s.dani, { smile: 0.3, blink: blinkAt(c.t, [PRE + 0.4]) });
     s.dani.neck.rotation.x = 0.45 * ss(PRE + 0.8, PRE + 1.3, c.t);
     face(s.hero, { smile: 0.8 });
-    camOn(s.dani, { d: 1.4, yaw: 0.35, fov: 40, k: c.k });
+    cam([1.08, 1.2, -0.55], headPos(s.dani).add(V(0, -0.08, 0)).toArray(), 42, 0.08, c.k);
   } },
   // bakery
   '4.10': { pad: 0.3, f(c) {

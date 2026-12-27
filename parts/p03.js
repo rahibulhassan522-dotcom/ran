@@ -31,7 +31,7 @@ export default {
     const h = base(c);
     tapLips(h, c.t, PRE + 0.35, 2, 0.3);
     face(h, { smile: 0.3, blink: 0 });
-    camOn(h, { d: 1.5, yaw: 0.25, fov: 38, k: c.k });
+    camOn(h, { d: 1.0, yaw: 0.3, down: 0.12, fov: 40, k: c.k });
   } },
   '3.2': { pad: 0.3, f(c) {
     const h = base(c); face(h, { smile: 0.7 });
@@ -48,7 +48,7 @@ export default {
     const h = base(c);
     face(h, { smile: 0, wide: 0.3, brow: 0.3 });
     h.neck.rotation.x = 0.45 * ss(0.2, 0.6, c.t);
-    camOn(h, { d: 1.6, yaw: 0.4, fov: 38, k: c.k });
+    camOn(h, { d: 1.0, yaw: 0.3, down: 0.15, fov: 40, k: c.k });
   } },
   '3.5': { pad: 0.4, f(c) {
     const h = base(c);
@@ -98,6 +98,6 @@ export default {
     } else reach(h, 'R', V(-0.24, -0.02, 0.03).lerp(h.pocketG.position.clone().add(V(0, 0.01, 0.05)), (stuff - 0.5) * 2), V(-1, 0, -0.4));
     pocketFat(h, 0.2);
     face(h, { smile: ss(1.0, 1.4, c.t) * 0.6, wide: 0.6 - ss(1.0, 1.4, c.t) * 0.6 });
-    camOn(h, { d: 1.4, yaw: 0.3, fov: 40, k: c.k });
+    camOn(h, { d: 1.0, yaw: 0.3, down: 0.15, fov: 40, k: c.k });
   } },
 };

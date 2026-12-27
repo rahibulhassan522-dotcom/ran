@@ -85,7 +85,7 @@ export default {
     const s = newKid(c, { heroUp: 1, laugh: 0.8, look: headPos(C.hero) });
     handToLips(s.hero, ss(0.2, 1.1, c.t), 'R', 0.05);
     face(s.hero, { smile: 0, wide: 0.6, brow: 0.5 });
-    camOn(s.hero, { d: 1.4, yaw: -0.2, fov: 40, k: c.k });
+    cam([0.5, 1.35, -0.6], headPos(s.hero).add(V(0, -0.1, 0)).toArray(), 42, 0.08, c.k);
   } },
   '6.52': { pad: 0.4, f(c) {
     const s = newKid(c, { heroUp: 1, laugh: 0.6, look: headPos(C.hero) });
@@ -93,7 +93,7 @@ export default {
     if (k < 1) handToLips(s.hero, 1 - k * 1.3 > 0 ? 1 - k : 0, 'R', 0.05);
     if (k > 0.4) reach(s.hero, 'R', V(-0.24, -0.02, 0.03).lerp(s.hero.pocketG.position.clone().add(V(0, 0.01, 0.05)), (k - 0.4) / 0.6), V(-1, 0, -0.4));
     face(s.hero, { smile: 0.7 });
-    camOn(s.hero, { d: 1.4, yaw: -0.2, fov: 40, k: c.k });
+    cam([0.5, 1.35, -0.6], headPos(s.hero).add(V(0, -0.1, 0)).toArray(), 42, 0.08, c.k);
   } },
   '6.53': { pad: 0.4, f(c) {
     const s = newKid(c, { heroUp: 1 }); ears(s.b, 1 - ss(0.4, 1.5, c.t));
@@ -169,10 +169,10 @@ export default {
   } },
   '6.64': { pad: 0.4, f(c) {
     kitchen(c, { light: 'evening', drawing: 'moon' });
-    const h = use(C.hero, -1.15, 0, -1.1, -2.3); pocketFat(h, 0.9);
-    const kip = use(C.kip, -1.45, 0, -0.55, 0.9); lookAt(kip, headPos(h), 1); face(kip, { smile: 0.6, wide: 0.4 });
+    const h = use(C.hero, -1.15, 0, -1.1, 2.6); pocketFat(h, 0.9);
+    const kip = use(C.kip, -1.45, 0, -0.55, -0.5); lookAt(kip, headPos(h), 1); face(kip, { smile: 0.6, wide: 0.4 });
     lookAt(h, headPos(kip), 1); talk(c, h, { smile: 0.8 });
-    camOn(h, { d: 1.5, yaw: 0.5, fov: 40, k: c.k });
+    cam([-0.45, 1.3, 0.3], headPos(h).add(V(0, -0.1, 0)).toArray(), 42, 0.08, c.k);
   } },
   '6.65': { pad: 0.4, f(c) {
     const k = kitchen(c, { light: 'evening', drawing: 'moon', doorOpen: ss(PRE + 0.9, PRE + 1.4, c.t) });
@@ -226,7 +226,7 @@ export default {
     if (trip > 0) { reach(kip, 'L', V(0.12, 0.3, 0.25), V(1, 0, -1)); reach(kip, 'R', V(-0.12, 0.3, 0.25), V(-1, 0, -1)); }
     face(kip, { smile: 0, wide: trip });
     const h = use(C.hero, -0.6, 0, -0.2, 1.0); pocketFat(h, 0.95); face(h, { smile: 0, wide: trip });
-    cam([-1.2, 1.5, 1.6], [0.9, 0.4, 0.9], 46, 0.15, c.k);
+    cam([0.0, 1.15, 2.3], [1.0, 0.45, 1.0], 44, 0.15, c.k);
   } },
   '6.72': { pad: 0.4, f(c) {
     bedroom(c, { light: 'night', box: 1 }); PL.bedroom.userData.ceil.intensity = 1.0;

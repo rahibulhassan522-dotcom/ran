@@ -45,13 +45,13 @@ export default {
   } },
   '12.5': { pad: 0.5, f(c) {
     const s = ride(c, { ladiesTurn: 1 });
-    handToLips(s.h, ss(PRE, PRE + 1.0, c.t), 'R', 0.04);
+    handToLips(s.h, ss(PRE, PRE + 1.0, c.t), 'R', 0);
     face(s.h, { smile: 0.8 });
     camOn(s.h, { d: 1.3, yaw: 0.45, fov: 40, k: c.k });
   } },
   '12.6': { pad: 3.0, f(c) {
     const s = ride(c, { ladiesTurn: 1 });
-    handToLips(s.h, 1, 'R', 0.04);
+    handToLips(s.h, 1, 'R', 0);
     face(s.h, { smile: 1, blink: blink(c, [1.3]) }); face(s.kip, { smile: 1 });
     camOn(s.h, { d: 1.2 + 0.4 * ss(1.0, c.d, c.t), yaw: 0.45, rise: 0.1, fov: 40, k: c.k });
   } },

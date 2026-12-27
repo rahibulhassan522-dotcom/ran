@@ -49,7 +49,7 @@ export default {
   } },
   '6.1': { pad: 0.3, f(c) {
     const s = gate(c); face(s.d, { smile: 1 }); talk(c, s.h, { smile: 0.6 });
-    camOn(s.h, { d: 1.5, yaw: 0.4, fov: 40, k: c.k });
+    cam(headPos(s.h).add(V(0.95, -0.05, 0.75)).toArray(), headPos(s.h).add(V(0, -0.08, 0)).toArray(), 40, 0.08, c.k);
   } },
   '6.2': { pad: 0.7, f(c) {
     const s = gate(c); face(s.d, { smile: 0, frown: 0.6, sad: 0.6 });
@@ -58,7 +58,7 @@ export default {
   } },
   '6.3': { pad: 0.3, f(c) {
     const s = gate(c); face(s.d, { smile: 0.5 }); talk(c, s.h, { smile: 1 });
-    camOn(s.h, { d: 1.5, yaw: 0.4, fov: 40, k: c.k });
+    cam(headPos(s.h).add(V(0.95, -0.05, 0.75)).toArray(), headPos(s.h).add(V(0, -0.08, 0)).toArray(), 40, 0.08, c.k);
   } },
   '6.4': { pad: 0.4, f(c) {
     const s = gate(c); face(s.d, { smile: 1, blink: blink(c, [1.6]) }); face(s.h, { smile: 0.8 });
@@ -79,11 +79,11 @@ export default {
     const pk = s.hero.pocketG.getWorldPosition(V(0, 0, 0));
     reachWorld(s.dani, 'R', pk.clone().add(V(0.12, 0.1, 0.05)), V(-1, -0.6, 0));
     talk(c, s.dani, { smile: 0.6, brow: 0.5 });
-    camOn(s.dani, { d: 1.3, yaw: 0.2, fov: 40, k: c.k });
+    cam([1.08, 1.2, -0.55], headPos(s.dani).add(V(0, -0.08, 0)).toArray(), 42, 0.08, c.k);
   } },
   '6.7': { pad: 0.5, f(c) {
     const s = lunch(c); face(s.dani, { smile: 0.3, brow: 0.5 }); talk(c, s.hero, { smile: 0.9 }, 9);
-    camOn(s.hero, { d: 1.3, yaw: -0.25, fov: 40, k: c.k });
+    cam([0.62, 1.2, -0.55], headPos(s.hero).add(V(0, -0.08, 0)).toArray(), 42, 0.08, c.k);
   } },
   '6.8': { pad: 0.3, f(c) {
     const s = lunch(c);

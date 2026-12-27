@@ -53,7 +53,7 @@ export default {
   } },
   '8.2': { pad: 0.3, f(c) {
     const s = kipSits(c); noteIn(s.kip, true, 1.25); s.kip.neck.rotation.x = 0.3;
-    cam(s.bp.clone().add(V(0.75, 0.75, 0.7)).toArray(), s.bp.clone().add(V(0.15, 0.1, 0.1)).toArray(), 42, 0.15, c.k);
+    cam([-1.0, 0.95, 1.1], [-0.35, 0.15, 0.05], 44, 0.15, c.k);
   } },
   '8.3': { pad: 0.3, f(c) {
     const s = kipSits(c); noteIn(s.kip, true, 1.25); s.kip.neck.rotation.x = 0.3;

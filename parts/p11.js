@@ -116,7 +116,7 @@ export default {
   } },
   '11.10': { pad: 0.4, f(c) {
     const s = line(c, { benno: 1 }); face(s.b, { smile: 0.8, blink: blink(c, [1.1]) });
-    cam([1.15, 1.25, 0.2], [0.1, 1.05, -0.3], 44, 0.12, c.k);
+    cam([1.35, 1.3, -0.4], [0.05, 1.0, -0.35], 44, 0.12, c.k);
   } },
   '11.11': { pad: 0.4, f(c) {
     const s = line(c, { benno: 1 }); face(s.b, { smile: 0.6 });
@@ -125,13 +125,13 @@ export default {
   } },
   '11.12': { pad: 0.7, f(c) {
     const s = line(c, { benno: 1 }); face(s.b, { smile: 1, blink: blink(c, [0.6]) }); face(s.hero, { smile: 1 });
-    cam([1.3, 1.35, 0.3], [0.3, 1.0, 0.0], 46, 0.12, c.k);
+    cam([1.45, 1.35, -0.65], [0.3, 1.0, 0.0], 46, 0.12, c.k);
   } },
   '11.13': { pad: 0.4, f(c) {
     const s = line(c, { dani: true });
     reachWorld(s.d, 'R', headPos(s.d).add(V(-0.08, 0.15, 0.05)), V(-1, 0.2, 0));
     face(s.d, { smile: 0.8, brow: 0.5 });
-    cam([1.2, 1.3, 0.2], [0.1, 1.1, -0.3], 44, 0.12, c.k);
+    cam([1.35, 1.3, -0.4], [0.05, 1.05, -0.35], 44, 0.12, c.k);
   } },
   '11.14': { pad: 0.5, f(c) {
     const s = line(c, { dani: true });

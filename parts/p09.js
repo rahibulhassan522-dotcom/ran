@@ -22,6 +22,7 @@ function night(c, { screen = false, giggle = 0, kipDown = 0, kipUp = 0, card = t
     laugh(kids[2], c, giggle); kids[2].torso.rotation.z = Math.sin(c.T * 12) * 0.04 * giggle;
     if (giggle > 1) { laugh(kids[4], c, 0.8); laugh(kids[7], c, 0.7); laugh(kids[1], c, 0.6); }
   }
+  h.userData.lights.forEach((p) => { p.intensity = p.position.z > 0 ? 1.3 : 0.7; });
   for (const ch of h.userData.crowd.children) ch.visible = !(Math.abs(ch.position.x - 3.4) < 1.3 && Math.abs(ch.position.z - 4.9) < 0.3);
   const mom = audienceSeat(C.mom, 9, 10); lookAt(mom, headPos(hero), 0.8); face(mom, { smile: 0.4 });
   const kip = audienceSeat(C.kip, 9, 11);

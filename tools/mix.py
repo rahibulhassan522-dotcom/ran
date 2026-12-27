@@ -58,9 +58,9 @@ def babble(seconds, kids=True, streams=14):
     return norm(fastlp(out, 1600))
 CLASS = babble(60, kids=True); HALL = babble(60, kids=False, streams=22)
 def loop(src, d):
-    reps = int(np.ceil(d * SR / len(src))) + 1; return np.tile(src, reps)[:int(d * SR)]
+    reps = int(np.ceil(d * SR / len(src))) + 1; return np.tile(src, reps)[:N]
 def bus_rumble(d):
-    n = int(d * SR); b = np.cumsum(rng.standard_normal(n)).astype(np.float32); b -= movavg(b, 2205); b = movavg(b, 40); b[:4410] = 0; b[-4410:] = 0
+    n = N; b = np.cumsum(rng.standard_normal(n)).astype(np.float32); b -= movavg(b, 2205); b = movavg(b, 40); b[:4410] = 0; b[-4410:] = 0
     return (b / (4 * np.sqrt((b ** 2).mean()))).astype(np.float32)
 # ---- voice: the note's voice sounds "inside paper"
 NOTE_VOICE = {'3.8', '6.32', '8.5', '8.6', '8.7', '10.5', '10.7', '10.9', '10.14'}

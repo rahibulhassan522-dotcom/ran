@@ -49,7 +49,7 @@ export function beginFrame() {
   pl.clouds.rotation.y = 0;
   current = null;
 }
-export function show(...names) { for (const n of names) PL[n].visible = true; current = PL[names[0]]; return current; }
+export function show(...names) { for (const n of names) PL[n].visible = true; current = PL[names[0]]; if (window.EV) window.EV.place = names[0]; return current; }
 // put a person into the current place, reset to a neutral pose
 export function use(P, x = 0, y = 0, z = 0, yaw = 0) {
   (current || scene).add(P.root); resetPerson(P); place(P, x, y, z, yaw); return P;
@@ -107,6 +107,7 @@ export function handToLips(P, k, side = 'R', stopShort = 0) {
 // a note pops above the hero's pocket and drops in
 export function noteDrop(P, t, t0) {
   const n = props.note;
+  if (window.EV) window.EV.drops.add(t0);
   if (t < t0 || t > t0 + 0.75) return;
   P.root.updateMatrixWorld(true);
   const pk = P.pocketG.getWorldPosition(V(0, 0, 0));

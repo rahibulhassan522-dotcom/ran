@@ -1,15 +1,19 @@
 // node render.mjs stills t1 t2 ...        -> previews/
 // node render.mjs part N [fps]            -> frames/pN/ (frames of one part)
 // node render.mjs info                    -> timeline
+// LANG_DUB=es before any of these uses lines_es.json (frames_es/, timeline_es.json)
 import { createRequire } from 'module';
 import fs from 'fs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const [mode, ...rest] = process.argv.slice(2);
+// LANG_DUB=es node render.mjs ... renders the dubbed timeline into frames_es/, timeline_es.json
+const LANG = process.env.LANG_DUB || '';
+const SUF = LANG ? `_${LANG}` : '';
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
 page.on('console', (m) => { const t = m.text(); if (!t.includes('GL Driver')) console.log('page:', t); });
 page.on('pageerror', (e) => console.log('ERR:', e.message));
-await page.goto('http://localhost:8123/index.html?t=0');
+await page.goto(`http://localhost:8123/index.html?t=0${LANG ? '&lang=' + LANG : ''}`);
 await page.waitForFunction(() => window.ready === true, null, { timeout: 300000 });
 const grab = async (t) => {
   const url = await page.evaluate((t) => { window.renderAt(t); return document.querySelector('canvas').toDataURL('image/png'); }, t);
@@ -17,8 +21,11 @@ const grab = async (t) => {
 };
 if (mode === 'info') {
   const tl = await page.evaluate(() => window.TL);
-  fs.writeFileSync('timeline.json', JSON.stringify(tl));
+  fs.writeFileSync(`timeline${SUF}.json`, JSON.stringify(tl));
   console.log('total', await page.evaluate(() => window.TOTAL));
+} else if (mode === 'events') {
+  fs.writeFileSync(`events${SUF}.json`, JSON.stringify(await page.evaluate(() => window.scanEvents())));
+  console.log('events written');
 } else if (mode === 'stills') {
   fs.mkdirSync('previews', { recursive: true });
   const tl = await page.evaluate(() => window.TL);
@@ -30,7 +37,7 @@ if (mode === 'info') {
 } else if (mode === 'part') {
   const p = +rest[0], fps = +rest[1] || 24;
   const [a, b] = await page.evaluate((p) => window.partRange(p), p);
-  const dir = `frames/p${String(p).padStart(2, '0')}`; fs.mkdirSync(dir, { recursive: true });
+  const dir = `frames${SUF}/p${String(p).padStart(2, '0')}`; fs.mkdirSync(dir, { recursive: true });
   const n = Math.round((b - a) * fps); const t0 = Date.now();
   for (let i = 0; i < n; i++) {
     const f = `${dir}/f${String(i).padStart(5, '0')}.png`;

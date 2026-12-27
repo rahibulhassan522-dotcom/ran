@@ -1,0 +1,2161 @@
+[
+{
+"part": 1,
+"sub": "",
+"text": "Te subes al autobús de la mañana.",
+"file": "audio/lines_es/1_0.wav",
+"dur": 2.29,
+"j": 0
+},
+{
+"part": 1,
+"sub": "",
+"text": "Le pagas al conductor y sonríes.",
+"file": "audio/lines_es/1_1.wav",
+"dur": 2.21,
+"j": 1
+},
+{
+"part": 1,
+"sub": "",
+"text": "Gracias. Te quiero.",
+"file": "audio/lines_es/1_2.wav",
+"dur": 2.479,
+"j": 2
+},
+{
+"part": 1,
+"sub": "",
+"text": "El conductor deja de masticar.",
+"file": "audio/lines_es/1_3.wav",
+"dur": 2.599,
+"j": 3
+},
+{
+"part": 1,
+"sub": "",
+"text": "Dos señoras mayores se dan la vuelta, despacio.",
+"file": "audio/lines_es/1_4.wav",
+"dur": 3.16,
+"j": 4
+},
+{
+"part": 1,
+"sub": "",
+"text": "Te tocas los labios. Dos veces.",
+"file": "audio/lines_es/1_5.wav",
+"dur": 2.647,
+"j": 5
+},
+{
+"part": 1,
+"sub": "",
+"text": "El conductor parpadea. Siguiente.",
+"file": "audio/lines_es/1_6.wav",
+"dur": 3.276,
+"j": 6
+},
+{
+"part": 1,
+"sub": "",
+"text": "Nadie lo oyó. Nadie lo recuerda.",
+"file": "audio/lines_es/1_7.wav",
+"dur": 2.43,
+"j": 7
+},
+{
+"part": 1,
+"sub": "",
+"text": "Solo algo pequeño cae en el bolsillo de tu abrigo.",
+"file": "audio/lines_es/1_8.wav",
+"dur": 2.861,
+"j": 8
+},
+{
+"part": 1,
+"sub": "",
+"text": "¿Y si pudieras retirar cualquier cosa que dices?",
+"file": "audio/lines_es/1_9.wav",
+"dur": 2.981,
+"j": 9
+},
+{
+"part": 2,
+"sub": "",
+"text": "Antes de esto, tu boca era un problema.",
+"file": "audio/lines_es/2_0.wav",
+"dur": 2.877,
+"i": 0,
+"j": 0
+},
+{
+"part": 2,
+"sub": "",
+"text": "En el cumpleaños del abuelo, levantaste tu vaso.",
+"file": "audio/lines_es/2_1.wav",
+"dur": 3.35,
+"i": 1,
+"j": 1
+},
+{
+"part": 2,
+"sub": "",
+"text": "\"Feliz cumpleaños, abuelo. Pareces de noventa.\"",
+"file": "audio/lines_es/2_2.wav",
+"dur": 3.917,
+"i": 2,
+"j": 2
+},
+{
+"part": 2,
+"sub": "",
+"text": "Ese día cumplía setenta.",
+"file": "audio/lines_es/2_3.wav",
+"dur": 1.992,
+"i": 3,
+"j": 3
+},
+{
+"part": 2,
+"sub": "",
+"text": "Cada noche terminaba igual, con la cara en la almohada.",
+"file": "audio/lines_es/2_4.wav",
+"dur": 3.326,
+"i": 4,
+"j": 4
+},
+{
+"part": 2,
+"sub": "",
+"text": "Repetías cada palabra hasta las dos de la mañana.",
+"file": "audio/lines_es/2_5.wav",
+"dur": 3.302,
+"i": 5,
+"j": 5
+},
+{
+"part": 3,
+"sub": "",
+"text": "Ahora funciona así.",
+"file": "audio/lines_es/3_0.wav",
+"dur": 1.442,
+"i": 6,
+"j": 0
+},
+{
+"part": 3,
+"sub": "",
+"text": "Tócate los labios dos veces en cinco segundos.",
+"file": "audio/lines_es/3_1.wav",
+"dur": 3.113,
+"i": 7,
+"j": 1
+},
+{
+"part": 3,
+"sub": "",
+"text": "Tu última frase desaparece de todos los oídos.",
+"file": "audio/lines_es/3_2.wav",
+"dur": 3.078,
+"i": 8,
+"j": 2
+},
+{
+"part": 3,
+"sub": "",
+"text": "Solo tus propias palabras. Solo la última frase.",
+"file": "audio/lines_es/3_3.wav",
+"dur": 3.465,
+"i": 9,
+"j": 3
+},
+{
+"part": 3,
+"sub": "",
+"text": "Pero las palabras no desaparecen de verdad.",
+"file": "audio/lines_es/3_4.wav",
+"dur": 2.822,
+"i": 10,
+"j": 4
+},
+{
+"part": 3,
+"sub": "",
+"text": "Metes la mano en el bolsillo.",
+"file": "audio/lines_es/3_5.wav",
+"dur": 1.709,
+"i": 11,
+"j": 5
+},
+{
+"part": 3,
+"sub": "",
+"text": "Una notita doblada.",
+"file": "audio/lines_es/3_6.wav",
+"dur": 1.671,
+"i": 12,
+"j": 6
+},
+{
+"part": 3,
+"sub": "",
+"text": "La abres.",
+"file": "audio/lines_es/3_7.wav",
+"dur": 0.832,
+"i": 13,
+"j": 7
+},
+{
+"part": 3,
+"sub": "",
+"text": "\"Gracias. Te quiero.\" Con tu propia voz.",
+"file": "audio/lines_es/3_8.wav",
+"dur": 4.345,
+"i": 14,
+"j": 8
+},
+{
+"part": 3,
+"sub": "",
+"text": "Las señoras se dan la vuelta otra vez.",
+"file": "audio/lines_es/3_9.wav",
+"dur": 2.364,
+"i": 15,
+"j": 9
+},
+{
+"part": 3,
+"sub": "",
+"text": "La doblas muy, muy rápido.",
+"file": "audio/lines_es/3_10.wav",
+"dur": 2.175,
+"i": 16,
+"j": 10
+},
+{
+"part": 4,
+"sub": "",
+"text": "En el desayuno, mamá pregunta por tu examen.",
+"file": "audio/lines_es/4_0.wav",
+"dur": 2.925,
+"i": 17,
+"j": 0
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Saqué tres de veinte.\"",
+"file": "audio/lines_es/4_1.wav",
+"dur": 1.486,
+"i": 18,
+"j": 1
+},
+{
+"part": 4,
+"sub": "",
+"text": "Toc, toc.",
+"file": "audio/lines_es/4_2.wav",
+"dur": 1.789,
+"i": 19,
+"j": 2
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Todavía no dan los resultados.\"",
+"file": "audio/lines_es/4_3.wav",
+"dur": 1.93,
+"i": 20,
+"j": 3
+},
+{
+"part": 4,
+"sub": "",
+"text": "Mamá sonríe y te sirve más jugo.",
+"file": "audio/lines_es/4_4.wav",
+"dur": 2.187,
+"i": 21,
+"j": 4
+},
+{
+"part": 4,
+"sub": "",
+"text": "En clase, te inclinas hacia tu amiga Dani.",
+"file": "audio/lines_es/4_5.wav",
+"dur": 2.995,
+"i": 22,
+"j": 5
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"El pelo de la maestra Lund parece una escoba al viento.\"",
+"file": "audio/lines_es/4_6.wav",
+"dur": 3.36,
+"i": 23,
+"j": 6
+},
+{
+"part": 4,
+"sub": "",
+"text": "Dani suelta una risa. La maestra Lund levanta la vista.",
+"file": "audio/lines_es/4_7.wav",
+"dur": 4.49,
+"i": 24,
+"j": 7
+},
+{
+"part": 4,
+"sub": "",
+"text": "Toc, toc.",
+"file": "audio/lines_es/4_8.wav",
+"dur": 1.932,
+"i": 25,
+"j": 8
+},
+{
+"part": 4,
+"sub": "",
+"text": "Dani parpadea y vuelve a su hoja.",
+"file": "audio/lines_es/4_9.wav",
+"dur": 2.799,
+"i": 26,
+"j": 9
+},
+{
+"part": 4,
+"sub": "",
+"text": "En la panadería, el panadero lleva un gorro blanco y alto.",
+"file": "audio/lines_es/4_10.wav",
+"dur": 4.278,
+"i": 27,
+"j": 10
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Lindo gorro. ¿Hay una piña debajo?\"",
+"file": "audio/lines_es/4_11.wav",
+"dur": 2.819,
+"i": 28,
+"j": 11
+},
+{
+"part": 4,
+"sub": "",
+"text": "Toc, toc.",
+"file": "audio/lines_es/4_12.wav",
+"dur": 1.707,
+"i": 29,
+"j": 12
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Un pan, por favor.\"",
+"file": "audio/lines_es/4_13.wav",
+"dur": 1.676,
+"i": 30,
+"j": 13
+},
+{
+"part": 4,
+"sub": "",
+"text": "Te da el más calentito.",
+"file": "audio/lines_es/4_14.wav",
+"dur": 1.651,
+"i": 31,
+"j": 14
+},
+{
+"part": 4,
+"sub": "",
+"text": "Para el viernes, tu bolsillo guarda once notas.",
+"file": "audio/lines_es/4_15.wav",
+"dur": 2.794,
+"i": 32,
+"j": 15
+},
+{
+"part": 4,
+"sub": "",
+"text": "Las escondes en una caja de zapatos vieja y la empujas bajo tu cama.",
+"file": "audio/lines_es/4_16.wav",
+"dur": 4.49,
+"i": 33,
+"j": 16
+},
+{
+"part": 5,
+"sub": "",
+"text": "Y luego está Kip.",
+"file": "audio/lines_es/5_0.wav",
+"dur": 1.328,
+"i": 34,
+"j": 0
+},
+{
+"part": 5,
+"sub": "",
+"text": "Kip tiene siete años. Dibuja todo el día.",
+"file": "audio/lines_es/5_1.wav",
+"dur": 4.148,
+"i": 35,
+"j": 1
+},
+{
+"part": 5,
+"sub": "",
+"text": "En el refrigerador cuelga su dibujo más nuevo.",
+"file": "audio/lines_es/5_2.wav",
+"dur": 3.141,
+"i": 36,
+"j": 2
+},
+{
+"part": 5,
+"sub": "",
+"text": "Un cohete rojo con tres ventanas redondas.",
+"file": "audio/lines_es/5_3.wav",
+"dur": 2.907,
+"i": 37,
+"j": 3
+},
+{
+"part": 5,
+"sub": "",
+"text": "Cada mañana, espera junto a él.",
+"file": "audio/lines_es/5_4.wav",
+"dur": 2.185,
+"i": 38,
+"j": 4
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"¿Te gusta mi cohete?\"",
+"file": "audio/lines_es/5_5.wav",
+"dur": 1.234,
+"i": 39,
+"j": 5
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"Parece una zanahoria con patas.\"",
+"file": "audio/lines_es/5_6.wav",
+"dur": 2.271,
+"i": 40,
+"j": 6
+},
+{
+"part": 5,
+"sub": "",
+"text": "A Kip le empieza a temblar el labio.",
+"file": "audio/lines_es/5_7.wav",
+"dur": 2.493,
+"i": 41,
+"j": 7
+},
+{
+"part": 5,
+"sub": "",
+"text": "Toc, toc.",
+"file": "audio/lines_es/5_8.wav",
+"dur": 1.844,
+"i": 42,
+"j": 8
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"¿Te gusta mi cohete?\"",
+"file": "audio/lines_es/5_9.wav",
+"dur": 1.249,
+"i": 43,
+"j": 9
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"Pregúntame luego.\"",
+"file": "audio/lines_es/5_10.wav",
+"dur": 1.403,
+"i": 44,
+"j": 10
+},
+{
+"part": 5,
+"sub": "",
+"text": "Agarras tu mochila y te vas.",
+"file": "audio/lines_es/5_11.wav",
+"dur": 1.861,
+"i": 45,
+"j": 11
+},
+{
+"part": 5,
+"sub": "",
+"text": "Kip se queda junto al refrigerador, con su lápiz en la mano.",
+"file": "audio/lines_es/5_12.wav",
+"dur": 4.058,
+"i": 46,
+"j": 12
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "El lunes, Dani tiene un corte de pelo nuevo.",
+"file": "audio/lines_es/6_0.wav",
+"dur": 2.987,
+"i": 47,
+"j": 0
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"¿Perdiste una apuesta?\"",
+"file": "audio/lines_es/6_1.wav",
+"dur": 1.345,
+"i": 48,
+"j": 1
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "Toc, toc.",
+"file": "audio/lines_es/6_2.wav",
+"dur": 1.9,
+"i": 49,
+"j": 2
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"Te queda muy bien.\"",
+"file": "audio/lines_es/6_3.wav",
+"dur": 1.424,
+"i": 50,
+"j": 3
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "Dani se lo toca y sonríe todo el día.",
+"file": "audio/lines_es/6_4.wav",
+"dur": 2.657,
+"i": 51,
+"j": 4
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "En el almuerzo, señala tu abrigo.",
+"file": "audio/lines_es/6_5.wav",
+"dur": 2.661,
+"i": 52,
+"j": 5
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"¿Por qué tus bolsillos siempre están tan llenos?\"",
+"file": "audio/lines_es/6_6.wav",
+"dur": 2.523,
+"i": 53,
+"j": 6
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"Golosinas.\"",
+"file": "audio/lines_es/6_7.wav",
+"dur": 1.241,
+"i": 54,
+"j": 7
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "Te roba una. Es una nota.",
+"file": "audio/lines_es/6_8.wav",
+"dur": 3.422,
+"i": 55,
+"j": 8
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "Se la quitas antes de que la abra.",
+"file": "audio/lines_es/6_9.wav",
+"dur": 2.113,
+"i": 56,
+"j": 9
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "El lunes en la noche, mamá prueba una receta nueva.",
+"file": "audio/lines_es/6_10.wav",
+"dur": 3.661,
+"i": 57,
+"j": 10
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Es verde, y algo adentro cruje.",
+"file": "audio/lines_es/6_11.wav",
+"dur": 2.473,
+"i": 58,
+"j": 11
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "\"Esto sabe a calcetín mojado.\"",
+"file": "audio/lines_es/6_12.wav",
+"dur": 2.264,
+"i": 59,
+"j": 12
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "La cuchara de mamá se detiene a medio camino.",
+"file": "audio/lines_es/6_13.wav",
+"dur": 3.045,
+"i": 60,
+"j": 13
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Toc, toc.",
+"file": "audio/lines_es/6_14.wav",
+"dur": 1.829,
+"i": 61,
+"j": 14
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "\"Mmm. Delicioso.\"",
+"file": "audio/lines_es/6_15.wav",
+"dur": 2.136,
+"i": 62,
+"j": 15
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Mamá sonríe feliz y te llena el plato hasta arriba.",
+"file": "audio/lines_es/6_16.wav",
+"dur": 3.277,
+"i": 63,
+"j": 16
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "El martes, la vuelve a hacer.",
+"file": "audio/lines_es/6_17.wav",
+"dur": 2.006,
+"i": 64,
+"j": 17
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "El miércoles, hace una olla doble.",
+"file": "audio/lines_es/6_18.wav",
+"dur": 2.681,
+"i": 65,
+"j": 18
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Te la comes cada noche con una gran sonrisa, porque tú lo dijiste.",
+"file": "audio/lines_es/6_19.wav",
+"dur": 4.261,
+"i": 66,
+"j": 19
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "Cada mañana, el conductor come el mismo sándwich de huevo en el semáforo en rojo.",
+"file": "audio/lines_es/6_20.wav",
+"dur": 5.068,
+"i": 67,
+"j": 20
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "El martes, su lonchera está vacía.",
+"file": "audio/lines_es/6_21.wav",
+"dur": 2.316,
+"i": 68,
+"j": 21
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "La mira por un buen rato.",
+"file": "audio/lines_es/6_22.wav",
+"dur": 1.701,
+"i": 69,
+"j": 22
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "Esta vez no dices nada.",
+"file": "audio/lines_es/6_23.wav",
+"dur": 1.618,
+"i": 70,
+"j": 23
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "Solo dejas tu sándwich junto a su máquina de boletos y te sientas.",
+"file": "audio/lines_es/6_24.wav",
+"dur": 4.015,
+"i": 71,
+"j": 24
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "En el siguiente semáforo, se lo come en cuatro mordidas.",
+"file": "audio/lines_es/6_25.wav",
+"dur": 3.713,
+"i": 72,
+"j": 25
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "El miércoles, te agachas por tu lápiz.",
+"file": "audio/lines_es/6_26.wav",
+"dur": 2.668,
+"i": 73,
+"j": 26
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Una nota se resbala de tu bolsillo.",
+"file": "audio/lines_es/6_27.wav",
+"dur": 2.63,
+"i": 74,
+"j": 27
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Se detiene bajo el zapato de la maestra Lund.",
+"file": "audio/lines_es/6_28.wav",
+"dur": 2.92,
+"i": 75,
+"j": 28
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Ella la recoge.",
+"file": "audio/lines_es/6_29.wav",
+"dur": 1.153,
+"i": 76,
+"j": 29
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "La abre.",
+"file": "audio/lines_es/6_30.wav",
+"dur": 0.781,
+"i": 77,
+"j": 30
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Tu voz llena el salón.",
+"file": "audio/lines_es/6_31.wav",
+"dur": 1.211,
+"i": 78,
+"j": 31
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "\"El pelo de la maestra Lund parece una escoba al viento.\"",
+"file": "audio/lines_es/6_32.wav",
+"dur": 3.308,
+"i": 79,
+"j": 32
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Veintiocho cabezas se giran hacia ti.",
+"file": "audio/lines_es/6_33.wav",
+"dur": 2.13,
+"i": 80,
+"j": 33
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Te tocas los labios. Dos veces. Tres veces.",
+"file": "audio/lines_es/6_34.wav",
+"dur": 3.616,
+"i": 81,
+"j": 34
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Nada.",
+"file": "audio/lines_es/6_35.wav",
+"dur": 0.718,
+"i": 82,
+"j": 35
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "El poder solo retira lo que acabas de decir.",
+"file": "audio/lines_es/6_36.wav",
+"dur": 2.63,
+"i": 83,
+"j": 36
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Esa frase tiene cinco días.",
+"file": "audio/lines_es/6_37.wav",
+"dur": 2.123,
+"i": 84,
+"j": 37
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "La maestra Lund se alisa el pelo.",
+"file": "audio/lines_es/6_38.wav",
+"dur": 2.348,
+"i": 85,
+"j": 38
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Te quedas después de clase una semana, limpiando pizarrones.",
+"file": "audio/lines_es/6_39.wav",
+"dur": 4.151,
+"i": 86,
+"j": 39
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "El jueves, un niño nuevo está al frente.",
+"file": "audio/lines_es/6_40.wav",
+"dur": 2.548,
+"i": 87,
+"j": 40
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Se llama Benno.",
+"file": "audio/lines_es/6_41.wav",
+"dur": 1.411,
+"i": 88,
+"j": 41
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "La maestra Lund le pide que salude.",
+"file": "audio/lines_es/6_42.wav",
+"dur": 2.407,
+"i": 89,
+"j": 42
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Benno la mira.",
+"file": "audio/lines_es/6_43.wav",
+"dur": 0.847,
+"i": 90,
+"j": 43
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "\"Buenos días, abuelita.\"",
+"file": "audio/lines_es/6_44.wav",
+"dur": 1.725,
+"i": 91,
+"j": 44
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Toda la clase se ríe.",
+"file": "audio/lines_es/6_45.wav",
+"dur": 1.523,
+"i": 92,
+"j": 45
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "A Benno se le ponen rojas las orejas.",
+"file": "audio/lines_es/6_46.wav",
+"dur": 2.198,
+"i": 93,
+"j": 46
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Te pones de pie.",
+"file": "audio/lines_es/6_47.wav",
+"dur": 1.533,
+"i": 94,
+"j": 47
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "\"¡Buenas noches, abuelito!\"",
+"file": "audio/lines_es/6_48.wav",
+"dur": 2.35,
+"i": 95,
+"j": 48
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Se lo dices a la maestra Lund, todavía más fuerte.",
+"file": "audio/lines_es/6_49.wav",
+"dur": 3.367,
+"i": 96,
+"j": 49
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Ahora todos se ríen de ti.",
+"file": "audio/lines_es/6_50.wav",
+"dur": 1.68,
+"i": 97,
+"j": 50
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Tu mano sube a tus labios.",
+"file": "audio/lines_es/6_51.wav",
+"dur": 2.022,
+"i": 98,
+"j": 51
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Mejor la metes en el bolsillo.",
+"file": "audio/lines_es/6_52.wav",
+"dur": 2.217,
+"i": 99,
+"j": 52
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Benno te mira. Una sonrisita.",
+"file": "audio/lines_es/6_53.wav",
+"dur": 2.843,
+"i": 100,
+"j": 53
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "En el almuerzo, se sienta a tu lado.",
+"file": "audio/lines_es/6_54.wav",
+"dur": 2.176,
+"i": 101,
+"j": 54
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Cada mañana, Kip vuelve a preguntar por su cohete.",
+"file": "audio/lines_es/6_55.wav",
+"dur": 3.434,
+"i": 102,
+"j": 55
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Deja de preguntar, Kip.\"",
+"file": "audio/lines_es/6_56.wav",
+"dur": 1.856,
+"i": 103,
+"j": 56
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Toc, toc.",
+"file": "audio/lines_es/6_57.wav",
+"dur": 1.905,
+"i": 104,
+"j": 57
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Los cohetes son para bebés.\"",
+"file": "audio/lines_es/6_58.wav",
+"dur": 1.68,
+"i": 105,
+"j": 58
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Toc, toc.",
+"file": "audio/lines_es/6_59.wav",
+"dur": 1.961,
+"i": 106,
+"j": 59
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Y cada mañana, lo único que oye es \"Pregúntame luego.\"",
+"file": "audio/lines_es/6_60.wav",
+"dur": 3.292,
+"i": 107,
+"j": 60
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "A veces, las palabras equivocadas son las bonitas.",
+"file": "audio/lines_es/6_61.wav",
+"dur": 3.658,
+"i": 108,
+"j": 61
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "El cohete de Kip ahora tiene una luna amarilla.",
+"file": "audio/lines_es/6_62.wav",
+"dur": 3.329,
+"i": 109,
+"j": 62
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Por una vez, lo miras de verdad.",
+"file": "audio/lines_es/6_63.wav",
+"dur": 1.92,
+"i": 110,
+"j": 63
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Kip, la verdad es que está muy bueno.\"",
+"file": "audio/lines_es/6_64.wav",
+"dur": 2.51,
+"i": 111,
+"j": 64
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Suena el timbre. Ahí está Dani.",
+"file": "audio/lines_es/6_65.wav",
+"dur": 2.736,
+"i": 112,
+"j": 65
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"¿Muy bueno? Ay, qué lindo.\"",
+"file": "audio/lines_es/6_66.wav",
+"dur": 2.639,
+"i": 113,
+"j": 66
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Se te calienta la cara.",
+"file": "audio/lines_es/6_67.wav",
+"dur": 1.501,
+"i": 114,
+"j": 67
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Toc, toc.",
+"file": "audio/lines_es/6_68.wav",
+"dur": 1.874,
+"i": 115,
+"j": 68
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Kip no oyó nada.",
+"file": "audio/lines_es/6_69.wav",
+"dur": 1.238,
+"i": 116,
+"j": 69
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Pregúntame luego.\"",
+"file": "audio/lines_es/6_70.wav",
+"dur": 1.217,
+"i": 117,
+"j": 70
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Más tarde, a la hora de dormir, Kip se tropieza con tu mochila.",
+"file": "audio/lines_es/6_71.wav",
+"dur": 4.087,
+"i": 118,
+"j": 71
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Perdón, Kip.\"",
+"file": "audio/lines_es/6_72.wav",
+"dur": 2.025,
+"i": 119,
+"j": 72
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Suena tonto. Toc, toc.",
+"file": "audio/lines_es/6_73.wav",
+"dur": 3.707,
+"i": 120,
+"j": 73
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Me gusta la luna.\"",
+"file": "audio/lines_es/6_74.wav",
+"dur": 1.014,
+"i": 121,
+"j": 74
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Demasiado suave. Toc, toc.",
+"file": "audio/lines_es/6_75.wav",
+"dur": 3.585,
+"i": 122,
+"j": 75
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "La caja de zapatos ya guarda cuarenta y siete notas.",
+"file": "audio/lines_es/6_76.wav",
+"dur": 3.215,
+"i": 123,
+"j": 76
+},
+{
+"part": 7,
+"sub": "",
+"text": "Pronto, nunca dices nada equivocado.",
+"file": "audio/lines_es/7_0.wav",
+"dur": 2.938,
+"i": 124,
+"j": 0
+},
+{
+"part": 7,
+"sub": "",
+"text": "Los maestros te adoran, y los papás te quieren en cada cena.",
+"file": "audio/lines_es/7_1.wav",
+"dur": 3.683,
+"i": 125,
+"j": 1
+},
+{
+"part": 7,
+"sub": "",
+"text": "Hasta el abuelo llama para decir que te has vuelto muy educado.",
+"file": "audio/lines_es/7_2.wav",
+"dur": 4.029,
+"i": 126,
+"j": 2
+},
+{
+"part": 7,
+"sub": "",
+"text": "Benno te pide ayuda para practicar cómo saludar.",
+"file": "audio/lines_es/7_3.wav",
+"dur": 3.627,
+"i": 127,
+"j": 3
+},
+{
+"part": 7,
+"sub": "",
+"text": "Se paran en el pasillo y él se lo dice a la pared, veinte veces, hasta que suena bien.",
+"file": "audio/lines_es/7_4.wav",
+"dur": 4.908,
+"i": 128,
+"j": 4
+},
+{
+"part": 7,
+"sub": "",
+"text": "La maestra Lund te elige para presentar el show de la escuela.",
+"file": "audio/lines_es/7_5.wav",
+"dur": 3.731,
+"i": 129,
+"j": 5
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"El viernes en la noche. Van a venir todas las familias.\"",
+"file": "audio/lines_es/7_6.wav",
+"dur": 3.613,
+"i": 130,
+"j": 6
+},
+{
+"part": 7,
+"sub": "",
+"text": "Practicas en el salón de actos vacío.",
+"file": "audio/lines_es/7_7.wav",
+"dur": 2.556,
+"i": 131,
+"j": 7
+},
+{
+"part": 7,
+"sub": "",
+"text": "Cada palabra equivocada desaparece con un toc.",
+"file": "audio/lines_es/7_8.wav",
+"dur": 2.93,
+"i": 132,
+"j": 8
+},
+{
+"part": 7,
+"sub": "",
+"text": "Veintitrés notas en un solo ensayo.",
+"file": "audio/lines_es/7_9.wav",
+"dur": 2.459,
+"i": 133,
+"j": 9
+},
+{
+"part": 7,
+"sub": "",
+"text": "Al final, un discurso perfecto.",
+"file": "audio/lines_es/7_10.wav",
+"dur": 2.64,
+"i": 134,
+"j": 10
+},
+{
+"part": 7,
+"sub": "",
+"text": "El conserje se apoya en su trapeador y aplaude.",
+"file": "audio/lines_es/7_11.wav",
+"dur": 3.007,
+"i": 135,
+"j": 11
+},
+{
+"part": 7,
+"sub": "",
+"text": "Por la ventanita de la puerta, Kip te mira con su lápiz en la mano.",
+"file": "audio/lines_es/7_12.wav",
+"dur": 4.046,
+"i": 136,
+"j": 12
+},
+{
+"part": 7,
+"sub": "",
+"text": "En la panadería, el panadero te regala un cuernito.",
+"file": "audio/lines_es/7_13.wav",
+"dur": 3.504,
+"i": 137,
+"j": 13
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"El niño más educado del pueblo.\"",
+"file": "audio/lines_es/7_14.wav",
+"dur": 2.512,
+"i": 138,
+"j": 14
+},
+{
+"part": 7,
+"sub": "",
+"text": "Debajo de tu cama, la caja de zapatos guarda doscientas doce notas.",
+"file": "audio/lines_es/7_15.wav",
+"dur": 4.2,
+"i": 139,
+"j": 15
+},
+{
+"part": 7,
+"sub": "",
+"text": "La tapa ya no cierra.",
+"file": "audio/lines_es/7_16.wav",
+"dur": 1.301,
+"i": 140,
+"j": 16
+},
+{
+"part": 7,
+"sub": "",
+"text": "Kip está en tu puerta.",
+"file": "audio/lines_es/7_17.wav",
+"dur": 1.768,
+"i": 141,
+"j": 17
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"Mi cohete va a estar en el show. En el muro de arte.\"",
+"file": "audio/lines_es/7_18.wav",
+"dur": 4.068,
+"i": 142,
+"j": 18
+},
+{
+"part": 7,
+"sub": "",
+"text": "Espera.",
+"file": "audio/lines_es/7_19.wav",
+"dur": 0.799,
+"i": 143,
+"j": 19
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"¿Vas a decir algo de él?\"",
+"file": "audio/lines_es/7_20.wav",
+"dur": 1.354,
+"i": 144,
+"j": 20
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"Ya veremos.\"",
+"file": "audio/lines_es/7_21.wav",
+"dur": 0.925,
+"i": 145,
+"j": 21
+},
+{
+"part": 8,
+"sub": "",
+"text": "El jueves, la puerta de tu cuarto está abierta.",
+"file": "audio/lines_es/8_0.wav",
+"dur": 2.86,
+"i": 146,
+"j": 0
+},
+{
+"part": 8,
+"sub": "",
+"text": "Kip está sentado en el piso.",
+"file": "audio/lines_es/8_1.wav",
+"dur": 2.063,
+"i": 147,
+"j": 1
+},
+{
+"part": 8,
+"sub": "",
+"text": "La caja de zapatos está abierta a su lado.",
+"file": "audio/lines_es/8_2.wav",
+"dur": 2.618,
+"i": 148,
+"j": 2
+},
+{
+"part": 8,
+"sub": "",
+"text": "Ha abierto tres notas.",
+"file": "audio/lines_es/8_3.wav",
+"dur": 1.765,
+"i": 149,
+"j": 3
+},
+{
+"part": 8,
+"sub": "",
+"text": "Tu voz sale de cada una.",
+"file": "audio/lines_es/8_4.wav",
+"dur": 1.53,
+"i": 150,
+"j": 4
+},
+{
+"part": 8,
+"sub": "",
+"text": "\"Parece una zanahoria con patas.\"",
+"file": "audio/lines_es/8_5.wav",
+"dur": 2.326,
+"i": 151,
+"j": 5
+},
+{
+"part": 8,
+"sub": "",
+"text": "\"Deja de preguntar, Kip.\"",
+"file": "audio/lines_es/8_6.wav",
+"dur": 1.893,
+"i": 152,
+"j": 6
+},
+{
+"part": 8,
+"sub": "",
+"text": "\"Los cohetes son para bebés.\"",
+"file": "audio/lines_es/8_7.wav",
+"dur": 2.15,
+"i": 153,
+"j": 7
+},
+{
+"part": 8,
+"sub": "",
+"text": "Kip no llora.",
+"file": "audio/lines_es/8_8.wav",
+"dur": 1.868,
+"i": 154,
+"j": 8
+},
+{
+"part": 8,
+"sub": "",
+"text": "Vuelve a meter las tres notas en la caja, con mucho cuidado, una por una.",
+"file": "audio/lines_es/8_9.wav",
+"dur": 4.916,
+"i": 155,
+"j": 9
+},
+{
+"part": 8,
+"sub": "",
+"text": "Luego se levanta, pasa a tu lado y cierra su puerta.",
+"file": "audio/lines_es/8_10.wav",
+"dur": 2.958,
+"i": 156,
+"j": 10
+},
+{
+"part": 8,
+"sub": "",
+"text": "Tocas dos veces. No contesta.",
+"file": "audio/lines_es/8_11.wav",
+"dur": 2.755,
+"i": 157,
+"j": 11
+},
+{
+"part": 8,
+"sub": "",
+"text": "En la cena, su silla está vacía.",
+"file": "audio/lines_es/8_12.wav",
+"dur": 2.206,
+"i": 158,
+"j": 12
+},
+{
+"part": 8,
+"sub": "",
+"text": "Mamá te mira. \"¿Qué pasó?\"",
+"file": "audio/lines_es/8_13.wav",
+"dur": 2.516,
+"i": 159,
+"j": 13
+},
+{
+"part": 8,
+"sub": "",
+"text": "Abres la boca, y por primera vez no sale nada.",
+"file": "audio/lines_es/8_14.wav",
+"dur": 2.774,
+"i": 160,
+"j": 14
+},
+{
+"part": 8,
+"sub": "",
+"text": "La puerta del refrigerador también está vacía.",
+"file": "audio/lines_es/8_15.wav",
+"dur": 2.92,
+"i": 161,
+"j": 15
+},
+{
+"part": 8,
+"sub": "",
+"text": "Encuentras el cohete en el bote de basura de la cocina, doblado en cuatro.",
+"file": "audio/lines_es/8_16.wav",
+"dur": 4.986,
+"i": 162,
+"j": 16
+},
+{
+"part": 8,
+"sub": "",
+"text": "Lo sacas.",
+"file": "audio/lines_es/8_17.wav",
+"dur": 0.596,
+"i": 163,
+"j": 17
+},
+{
+"part": 8,
+"sub": "",
+"text": "Lo alisas con la mano.",
+"file": "audio/lines_es/8_18.wav",
+"dur": 1.456,
+"i": 164,
+"j": 18
+},
+{
+"part": 9,
+"sub": "",
+"text": "Viernes en la noche. Doscientos papás.",
+"file": "audio/lines_es/9_0.wav",
+"dur": 2.663,
+"i": 165,
+"j": 0
+},
+{
+"part": 9,
+"sub": "",
+"text": "Kip está en la última fila con mamá.",
+"file": "audio/lines_es/9_1.wav",
+"dur": 2.397,
+"i": 166,
+"j": 1
+},
+{
+"part": 9,
+"sub": "",
+"text": "No te mira.",
+"file": "audio/lines_es/9_2.wav",
+"dur": 1.118,
+"i": 167,
+"j": 2
+},
+{
+"part": 9,
+"sub": "",
+"text": "Tu discurso es perfecto. Ni un solo toc.",
+"file": "audio/lines_es/9_3.wav",
+"dur": 3.746,
+"i": 168,
+"j": 3
+},
+{
+"part": 9,
+"sub": "",
+"text": "Luego el muro de arte aparece en la pantalla grande.",
+"file": "audio/lines_es/9_4.wav",
+"dur": 3.154,
+"i": 169,
+"j": 4
+},
+{
+"part": 9,
+"sub": "",
+"text": "Un cohete, con cuatro líneas de doblez.",
+"file": "audio/lines_es/9_5.wav",
+"dur": 2.968,
+"i": 170,
+"j": 5
+},
+{
+"part": 9,
+"sub": "",
+"text": "Un niño de la primera fila suelta una risita.",
+"file": "audio/lines_es/9_6.wav",
+"dur": 3.366,
+"i": 171,
+"j": 6
+},
+{
+"part": 9,
+"sub": "",
+"text": "Luego unos cuantos más.",
+"file": "audio/lines_es/9_7.wav",
+"dur": 1.847,
+"i": 172,
+"j": 7
+},
+{
+"part": 9,
+"sub": "",
+"text": "Kip se hunde en su silla.",
+"file": "audio/lines_es/9_8.wav",
+"dur": 1.744,
+"i": 173,
+"j": 8
+},
+{
+"part": 9,
+"sub": "",
+"text": "Tu tarjeta dice: \"Gracias y buenas noches.\"",
+"file": "audio/lines_es/9_9.wav",
+"dur": 3.11,
+"i": 174,
+"j": 9
+},
+{
+"part": 9,
+"sub": "",
+"text": "Dejas la tarjeta.",
+"file": "audio/lines_es/9_10.wav",
+"dur": 1.203,
+"i": 175,
+"j": 10
+},
+{
+"part": 9,
+"sub": "",
+"text": "\"Mi hermano Kip dibujó ese cohete.\"",
+"file": "audio/lines_es/9_11.wav",
+"dur": 2.745,
+"i": 176,
+"j": 11
+},
+{
+"part": 9,
+"sub": "",
+"text": "\"Tiene siete años.\"",
+"file": "audio/lines_es/9_12.wav",
+"dur": 1.48,
+"i": 177,
+"j": 12
+},
+{
+"part": 9,
+"sub": "",
+"text": "\"Es lo mejor que hay en este salón.\"",
+"file": "audio/lines_es/9_13.wav",
+"dur": 1.807,
+"i": 178,
+"j": 13
+},
+{
+"part": 9,
+"sub": "",
+"text": "El salón se queda en silencio.",
+"file": "audio/lines_es/9_14.wav",
+"dur": 1.892,
+"i": 179,
+"j": 14
+},
+{
+"part": 9,
+"sub": "",
+"text": "Tu cara se pone tan roja como el cohete.",
+"file": "audio/lines_es/9_15.wav",
+"dur": 2.636,
+"i": 180,
+"j": 15
+},
+{
+"part": 9,
+"sub": "",
+"text": "Tu mano sube a tus labios.",
+"file": "audio/lines_es/9_16.wav",
+"dur": 1.94,
+"i": 181,
+"j": 16
+},
+{
+"part": 9,
+"sub": "",
+"text": "Cinco segundos. Cuatro. Tres.",
+"file": "audio/lines_es/9_17.wav",
+"dur": 3.384,
+"i": 182,
+"j": 17
+},
+{
+"part": 9,
+"sub": "",
+"text": "Tu mano baja.",
+"file": "audio/lines_es/9_18.wav",
+"dur": 1.486,
+"i": 183,
+"j": 18
+},
+{
+"part": 9,
+"sub": "",
+"text": "Dos. Uno.",
+"file": "audio/lines_es/9_19.wav",
+"dur": 0.959,
+"i": 184,
+"j": 19
+},
+{
+"part": 9,
+"sub": "",
+"text": "Se queda dicho.",
+"file": "audio/lines_es/9_20.wav",
+"dur": 1.52,
+"i": 185,
+"j": 20
+},
+{
+"part": 9,
+"sub": "",
+"text": "En la última fila, Kip se endereza.",
+"file": "audio/lines_es/9_21.wav",
+"dur": 2.683,
+"i": 186,
+"j": 21
+},
+{
+"part": 10,
+"sub": "",
+"text": "Esa noche, Kip toca a tu puerta.",
+"file": "audio/lines_es/10_0.wav",
+"dur": 3.87,
+"i": 187,
+"j": 0
+},
+{
+"part": 10,
+"sub": "",
+"text": "Trae la caja de zapatos.",
+"file": "audio/lines_es/10_1.wav",
+"dur": 1.568,
+"i": 188,
+"j": 1
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"¿Hay más?\"",
+"file": "audio/lines_es/10_2.wav",
+"dur": 1.082,
+"i": 189,
+"j": 2
+},
+{
+"part": 10,
+"sub": "",
+"text": "Se sientan juntos en el piso.",
+"file": "audio/lines_es/10_3.wav",
+"dur": 2.019,
+"i": 190,
+"j": 3
+},
+{
+"part": 10,
+"sub": "",
+"text": "Abre una.",
+"file": "audio/lines_es/10_4.wav",
+"dur": 1.31,
+"i": 191,
+"j": 4
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Kip, la verdad es que está muy bueno.\"",
+"file": "audio/lines_es/10_5.wav",
+"dur": 2.556,
+"i": 192,
+"j": 5
+},
+{
+"part": 10,
+"sub": "",
+"text": "Abre otra.",
+"file": "audio/lines_es/10_6.wav",
+"dur": 1.244,
+"i": 193,
+"j": 6
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Me gusta la luna.\"",
+"file": "audio/lines_es/10_7.wav",
+"dur": 1.002,
+"i": 194,
+"j": 7
+},
+{
+"part": 10,
+"sub": "",
+"text": "Otra.",
+"file": "audio/lines_es/10_8.wav",
+"dur": 0.707,
+"i": 195,
+"j": 8
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Perdón, Kip.\"",
+"file": "audio/lines_es/10_9.wav",
+"dur": 2.007,
+"i": 196,
+"j": 9
+},
+{
+"part": 10,
+"sub": "",
+"text": "Kip hace dos montones.",
+"file": "audio/lines_es/10_10.wav",
+"dur": 1.963,
+"i": 197,
+"j": 10
+},
+{
+"part": 10,
+"sub": "",
+"text": "Las notas feas van a la basura.",
+"file": "audio/lines_es/10_11.wav",
+"dur": 2.04,
+"i": 198,
+"j": 11
+},
+{
+"part": 10,
+"sub": "",
+"text": "Las notas bonitas van al bolsillo de su pijama.",
+"file": "audio/lines_es/10_12.wav",
+"dur": 3.21,
+"i": 199,
+"j": 12
+},
+{
+"part": 10,
+"sub": "",
+"text": "Abre una más.",
+"file": "audio/lines_es/10_13.wav",
+"dur": 1.465,
+"i": 200,
+"j": 13
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Gracias. Te quiero.\"",
+"file": "audio/lines_es/10_14.wav",
+"dur": 2.049,
+"i": 201,
+"j": 14
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"¿Para quién es esa?\"",
+"file": "audio/lines_es/10_15.wav",
+"dur": 1.021,
+"i": 202,
+"j": 15
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Para el conductor del autobús.\"",
+"file": "audio/lines_es/10_16.wav",
+"dur": 2.092,
+"i": 203,
+"j": 16
+},
+{
+"part": 10,
+"sub": "",
+"text": "Kip se ríe tanto que resopla.",
+"file": "audio/lines_es/10_17.wav",
+"dur": 2.069,
+"i": 204,
+"j": 17
+},
+{
+"part": 10,
+"sub": "",
+"text": "Se queda dormido en tu piso, con treinta y una notas en las manos.",
+"file": "audio/lines_es/10_18.wav",
+"dur": 3.964,
+"i": 205,
+"j": 18
+},
+{
+"part": 11,
+"sub": "",
+"text": "El lunes en la mañana, la gran olla verde vuelve a estar en la estufa.",
+"file": "audio/lines_es/11_0.wav",
+"dur": 4.076,
+"i": 206,
+"j": 0
+},
+{
+"part": 11,
+"sub": "",
+"text": "Mamá levanta el cucharón y te mira.",
+"file": "audio/lines_es/11_1.wav",
+"dur": 2.535,
+"i": 207,
+"j": 1
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Mamá, honestamente, sabe a calcetín mojado.\"",
+"file": "audio/lines_es/11_2.wav",
+"dur": 3.318,
+"i": 208,
+"j": 2
+},
+{
+"part": 11,
+"sub": "",
+"text": "Mamá se te queda mirando, y luego se ríe hasta que tiene que sentarse.",
+"file": "audio/lines_es/11_3.wav",
+"dur": 4.241,
+"i": 209,
+"j": 3
+},
+{
+"part": 11,
+"sub": "",
+"text": "Tira toda la olla, y Kip festeja con la cuchara en el aire.",
+"file": "audio/lines_es/11_4.wav",
+"dur": 3.692,
+"i": 210,
+"j": 4
+},
+{
+"part": 11,
+"sub": "",
+"text": "En la escuela, el cohete cuelga junto a la puerta principal.",
+"file": "audio/lines_es/11_5.wav",
+"dur": 3.884,
+"i": 211,
+"j": 5
+},
+{
+"part": 11,
+"sub": "",
+"text": "La maestra Lund lo puso en un marco.",
+"file": "audio/lines_es/11_6.wav",
+"dur": 2.468,
+"i": 212,
+"j": 6
+},
+{
+"part": 11,
+"sub": "",
+"text": "En clase, se forma una fila en tu pupitre.",
+"file": "audio/lines_es/11_7.wav",
+"dur": 3.44,
+"i": 213,
+"j": 7
+},
+{
+"part": 11,
+"sub": "",
+"text": "Cada niño trae un dibujo.",
+"file": "audio/lines_es/11_8.wav",
+"dur": 1.965,
+"i": 214,
+"j": 8
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Di algo del mío.\"",
+"file": "audio/lines_es/11_9.wav",
+"dur": 1.56,
+"i": 215,
+"j": 9
+},
+{
+"part": 11,
+"sub": "",
+"text": "Benno levanta un caballo con cinco patas.",
+"file": "audio/lines_es/11_10.wav",
+"dur": 2.946,
+"i": 216,
+"j": 10
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"La quinta pata es mi favorita.\"",
+"file": "audio/lines_es/11_11.wav",
+"dur": 2.614,
+"i": 217,
+"j": 11
+},
+{
+"part": 11,
+"sub": "",
+"text": "Sin toc.",
+"file": "audio/lines_es/11_12.wav",
+"dur": 1.067,
+"i": 218,
+"j": 12
+},
+{
+"part": 11,
+"sub": "",
+"text": "Dani señala su pelo.",
+"file": "audio/lines_es/11_13.wav",
+"dur": 2.064,
+"i": 219,
+"j": 13
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Ahora di lo que de verdad piensas.\"",
+"file": "audio/lines_es/11_14.wav",
+"dur": 2.048,
+"i": 220,
+"j": 14
+},
+{
+"part": 11,
+"sub": "",
+"text": "Abres la boca.",
+"file": "audio/lines_es/11_15.wav",
+"dur": 0.97,
+"i": 221,
+"j": 15
+},
+{
+"part": 11,
+"sub": "",
+"text": "La vuelves a cerrar.",
+"file": "audio/lines_es/11_16.wav",
+"dur": 1.073,
+"i": 222,
+"j": 16
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"¿Golosinas?\"",
+"file": "audio/lines_es/11_17.wav",
+"dur": 0.959,
+"i": 223,
+"j": 17
+},
+{
+"part": 12,
+"sub": "",
+"text": "Ahora Kip va contigo en el autobús.",
+"file": "audio/lines_es/12_0.wav",
+"dur": 2.665,
+"i": 224,
+"j": 0
+},
+{
+"part": 12,
+"sub": "",
+"text": "Le susurra algo al conductor.",
+"file": "audio/lines_es/12_1.wav",
+"dur": 2.198,
+"i": 225,
+"j": 1
+},
+{
+"part": 12,
+"sub": "",
+"text": "El conductor te mira.",
+"file": "audio/lines_es/12_2.wav",
+"dur": 1.552,
+"i": 226,
+"j": 2
+},
+{
+"part": 12,
+"sub": "",
+"text": "\"Yo también te quiero, chico.\"",
+"file": "audio/lines_es/12_3.wav",
+"dur": 2.27,
+"i": 227,
+"j": 3
+},
+{
+"part": 12,
+"sub": "",
+"text": "Las dos señoras mayores se dan la vuelta.",
+"file": "audio/lines_es/12_4.wav",
+"dur": 2.511,
+"i": 228,
+"j": 4
+},
+{
+"part": 12,
+"sub": "",
+"text": "Tu mano sube a tus labios.",
+"file": "audio/lines_es/12_5.wav",
+"dur": 1.926,
+"i": 229,
+"j": 5
+},
+{
+"part": 12,
+"sub": "",
+"text": "Y ahí la dejas.",
+"file": "audio/lines_es/12_6.wav",
+"dur": 0.924,
+"i": 230,
+"j": 6
+}
+]

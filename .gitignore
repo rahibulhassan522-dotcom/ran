@@ -1,5 +1,6 @@
 node_modules/
 frames/
+frames_es/
 previews/
 *.mp4
 audio/*.wav

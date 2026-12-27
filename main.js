@@ -30,6 +30,7 @@ function renderAt(t) {
   if (!window.NODRAW) draw(c.over);
 }
 window.renderAt = renderAt;
+if (q.get('thumb')) { const th = (await import('./parts/thumb.js')).default; window.renderThumb = (v) => { beginFrame(); th(v); draw([]); }; }
 // sound events: which place each shot shows, and when notes drop into the pocket
 window.scanEvents = () => {
   window.NODRAW = true; const out = [];

@@ -6,7 +6,7 @@ export { THREE };
 export const W = 1280, H = 720;
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setSize(W, H);
-renderer.setPixelRatio(1);
+renderer.setPixelRatio(+(new URLSearchParams(location.search).get('pr') || 1));
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.outputColorSpace = THREE.SRGBColorSpace;

@@ -1,0 +1,2161 @@
+[
+{
+"part": 1,
+"sub": "",
+"text": "You step onto the morning bus.",
+"file": "audio/lines/p1_0.wav",
+"dur": 1.73,
+"j": 0
+},
+{
+"part": 1,
+"sub": "",
+"text": "You pay the driver and smile.",
+"file": "audio/lines/p1_1.wav",
+"dur": 1.695,
+"j": 1
+},
+{
+"part": 1,
+"sub": "",
+"text": "Thanks. Love you.",
+"file": "audio/lines/p1_2.wav",
+"dur": 1.438,
+"j": 2
+},
+{
+"part": 1,
+"sub": "",
+"text": "The driver stops chewing.",
+"file": "audio/lines/p1_3.wav",
+"dur": 1.393,
+"j": 3
+},
+{
+"part": 1,
+"sub": "",
+"text": "Two old ladies turn around slowly.",
+"file": "audio/lines/p1_4.wav",
+"dur": 2.09,
+"j": 4
+},
+{
+"part": 1,
+"sub": "",
+"text": "You tap your lips. Twice.",
+"file": "audio/lines/p1_5.wav",
+"dur": 2.076,
+"j": 5
+},
+{
+"part": 1,
+"sub": "",
+"text": "The driver blinks. Next.",
+"file": "audio/lines/p1_6.wav",
+"dur": 1.844,
+"j": 6
+},
+{
+"part": 1,
+"sub": "",
+"text": "Nobody heard it. Nobody remembers it.",
+"file": "audio/lines/p1_7.wav",
+"dur": 2.274,
+"j": 7
+},
+{
+"part": 1,
+"sub": "",
+"text": "Only something small drops into your coat pocket.",
+"file": "audio/lines/p1_8.wav",
+"dur": 2.531,
+"j": 8
+},
+{
+"part": 1,
+"sub": "",
+"text": "What if you could take back anything you say?",
+"file": "audio/lines/p1_9.wav",
+"dur": 1.811,
+"j": 9
+},
+{
+"part": 2,
+"sub": "",
+"text": "Before this, your mouth was a problem.",
+"file": "audio/lines/a000.wav",
+"dur": 2.159,
+"i": 0,
+"j": 0
+},
+{
+"part": 2,
+"sub": "",
+"text": "At Grandpa's birthday, you raised your glass.",
+"file": "audio/lines/a001.wav",
+"dur": 2.543,
+"i": 1,
+"j": 1
+},
+{
+"part": 2,
+"sub": "",
+"text": "\"Happy birthday, Grandpa. You look ninety.\"",
+"file": "audio/lines/a002.wav",
+"dur": 2.877,
+"i": 2,
+"j": 2
+},
+{
+"part": 2,
+"sub": "",
+"text": "He was turning seventy that day.",
+"file": "audio/lines/a003.wav",
+"dur": 1.579,
+"i": 3,
+"j": 3
+},
+{
+"part": 2,
+"sub": "",
+"text": "Every evening ended the same way, with your face in your pillow.",
+"file": "audio/lines/a004.wav",
+"dur": 2.902,
+"i": 4,
+"j": 4
+},
+{
+"part": 2,
+"sub": "",
+"text": "You replayed every word until two in the morning.",
+"file": "audio/lines/a005.wav",
+"dur": 2.345,
+"i": 5,
+"j": 5
+},
+{
+"part": 3,
+"sub": "",
+"text": "Now it works like this.",
+"file": "audio/lines/a006.wav",
+"dur": 1.358,
+"i": 6,
+"j": 0
+},
+{
+"part": 3,
+"sub": "",
+"text": "Tap your lips twice within five seconds.",
+"file": "audio/lines/a007.wav",
+"dur": 2.241,
+"i": 7,
+"j": 1
+},
+{
+"part": 3,
+"sub": "",
+"text": "Your last sentence is gone from every ear.",
+"file": "audio/lines/a008.wav",
+"dur": 2.287,
+"i": 8,
+"j": 2
+},
+{
+"part": 3,
+"sub": "",
+"text": "Only your own words. Only the last sentence.",
+"file": "audio/lines/a009.wav",
+"dur": 2.889,
+"i": 9,
+"j": 3
+},
+{
+"part": 3,
+"sub": "",
+"text": "But the words don't really disappear.",
+"file": "audio/lines/a010.wav",
+"dur": 1.602,
+"i": 10,
+"j": 4
+},
+{
+"part": 3,
+"sub": "",
+"text": "You reach into your pocket.",
+"file": "audio/lines/a011.wav",
+"dur": 1.184,
+"i": 11,
+"j": 5
+},
+{
+"part": 3,
+"sub": "",
+"text": "A small folded note.",
+"file": "audio/lines/a012.wav",
+"dur": 1.37,
+"i": 12,
+"j": 6
+},
+{
+"part": 3,
+"sub": "",
+"text": "You open it.",
+"file": "audio/lines/a013.wav",
+"dur": 0.615,
+"i": 13,
+"j": 7
+},
+{
+"part": 3,
+"sub": "",
+"text": "\"Thanks. Love you.\" In your own voice.",
+"file": "audio/lines/a014.wav",
+"dur": 2.818,
+"i": 14,
+"j": 8
+},
+{
+"part": 3,
+"sub": "",
+"text": "The old ladies turn around again.",
+"file": "audio/lines/a015.wav",
+"dur": 1.869,
+"i": 15,
+"j": 9
+},
+{
+"part": 3,
+"sub": "",
+"text": "You fold it very, very fast.",
+"file": "audio/lines/a016.wav",
+"dur": 1.707,
+"i": 16,
+"j": 10
+},
+{
+"part": 4,
+"sub": "",
+"text": "At breakfast, Mom asks about your test.",
+"file": "audio/lines/a017.wav",
+"dur": 2.426,
+"i": 17,
+"j": 0
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"I got three out of twenty.\"",
+"file": "audio/lines/a018.wav",
+"dur": 1.591,
+"i": 18,
+"j": 1
+},
+{
+"part": 4,
+"sub": "",
+"text": "Tap, tap.",
+"file": "audio/lines/a019.wav",
+"dur": 0.743,
+"i": 19,
+"j": 2
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Still waiting for the results.\"",
+"file": "audio/lines/a020.wav",
+"dur": 1.718,
+"i": 20,
+"j": 3
+},
+{
+"part": 4,
+"sub": "",
+"text": "Mom smiles and pours more juice.",
+"file": "audio/lines/a021.wav",
+"dur": 2.101,
+"i": 21,
+"j": 4
+},
+{
+"part": 4,
+"sub": "",
+"text": "In class, you lean over to your friend Dani.",
+"file": "audio/lines/a022.wav",
+"dur": 2.543,
+"i": 22,
+"j": 5
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Ms. Lund's hair looks like a broom in the wind.\"",
+"file": "audio/lines/a023.wav",
+"dur": 2.09,
+"i": 23,
+"j": 6
+},
+{
+"part": 4,
+"sub": "",
+"text": "Dani snorts. Ms. Lund looks up.",
+"file": "audio/lines/a024.wav",
+"dur": 2.332,
+"i": 24,
+"j": 7
+},
+{
+"part": 4,
+"sub": "",
+"text": "Tap, tap.",
+"file": "audio/lines/a025.wav",
+"dur": 0.673,
+"i": 25,
+"j": 8
+},
+{
+"part": 4,
+"sub": "",
+"text": "Dani blinks and goes back to her worksheet.",
+"file": "audio/lines/a026.wav",
+"dur": 2.392,
+"i": 26,
+"j": 9
+},
+{
+"part": 4,
+"sub": "",
+"text": "At the bakery, the baker wears a tall white hat.",
+"file": "audio/lines/a027.wav",
+"dur": 2.682,
+"i": 27,
+"j": 10
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"Nice hat. Is there a pineapple under it?\"",
+"file": "audio/lines/a028.wav",
+"dur": 2.216,
+"i": 28,
+"j": 11
+},
+{
+"part": 4,
+"sub": "",
+"text": "Tap, tap.",
+"file": "audio/lines/a029.wav",
+"dur": 0.697,
+"i": 29,
+"j": 12
+},
+{
+"part": 4,
+"sub": "",
+"text": "\"One loaf, please.\"",
+"file": "audio/lines/a030.wav",
+"dur": 1.022,
+"i": 30,
+"j": 13
+},
+{
+"part": 4,
+"sub": "",
+"text": "He hands you the warmest one.",
+"file": "audio/lines/a031.wav",
+"dur": 1.463,
+"i": 31,
+"j": 14
+},
+{
+"part": 4,
+"sub": "",
+"text": "By Friday, your pocket holds eleven notes.",
+"file": "audio/lines/a032.wav",
+"dur": 2.531,
+"i": 32,
+"j": 15
+},
+{
+"part": 4,
+"sub": "",
+"text": "You hide them in an old shoebox and push it under your bed.",
+"file": "audio/lines/a033.wav",
+"dur": 2.682,
+"i": 33,
+"j": 16
+},
+{
+"part": 5,
+"sub": "",
+"text": "Then there's Kip.",
+"file": "audio/lines/a034.wav",
+"dur": 0.789,
+"i": 34,
+"j": 0
+},
+{
+"part": 5,
+"sub": "",
+"text": "Kip is seven. He draws all day.",
+"file": "audio/lines/a035.wav",
+"dur": 2.622,
+"i": 35,
+"j": 1
+},
+{
+"part": 5,
+"sub": "",
+"text": "On the fridge hangs his newest drawing.",
+"file": "audio/lines/a036.wav",
+"dur": 1.858,
+"i": 36,
+"j": 2
+},
+{
+"part": 5,
+"sub": "",
+"text": "A red rocket with three round windows.",
+"file": "audio/lines/a037.wav",
+"dur": 2.299,
+"i": 37,
+"j": 3
+},
+{
+"part": 5,
+"sub": "",
+"text": "Every morning, he waits beside it.",
+"file": "audio/lines/a038.wav",
+"dur": 1.649,
+"i": 38,
+"j": 4
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"Do you like my rocket?\"",
+"file": "audio/lines/a039.wav",
+"dur": 1.103,
+"i": 39,
+"j": 5
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"It looks like a carrot with legs.\"",
+"file": "audio/lines/a040.wav",
+"dur": 1.718,
+"i": 40,
+"j": 6
+},
+{
+"part": 5,
+"sub": "",
+"text": "Kip's lip starts to shake.",
+"file": "audio/lines/a041.wav",
+"dur": 1.509,
+"i": 41,
+"j": 7
+},
+{
+"part": 5,
+"sub": "",
+"text": "Tap, tap.",
+"file": "audio/lines/a042.wav",
+"dur": 0.731,
+"i": 42,
+"j": 8
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"Do you like my rocket?\"",
+"file": "audio/lines/a043.wav",
+"dur": 1.115,
+"i": 43,
+"j": 9
+},
+{
+"part": 5,
+"sub": "",
+"text": "\"Ask me later.\"",
+"file": "audio/lines/a044.wav",
+"dur": 0.848,
+"i": 44,
+"j": 10
+},
+{
+"part": 5,
+"sub": "",
+"text": "You grab your bag and leave.",
+"file": "audio/lines/a045.wav",
+"dur": 1.567,
+"i": 45,
+"j": 11
+},
+{
+"part": 5,
+"sub": "",
+"text": "Kip stays by the fridge, holding his pencil.",
+"file": "audio/lines/a046.wav",
+"dur": 2.345,
+"i": 46,
+"j": 12
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "On Monday, Dani has a new haircut.",
+"file": "audio/lines/a047.wav",
+"dur": 1.927,
+"i": 47,
+"j": 0
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"Did you lose a bet?\"",
+"file": "audio/lines/a048.wav",
+"dur": 0.859,
+"i": 48,
+"j": 1
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "Tap, tap.",
+"file": "audio/lines/a049.wav",
+"dur": 0.836,
+"i": 49,
+"j": 2
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"It really suits you.\"",
+"file": "audio/lines/a050.wav",
+"dur": 1.08,
+"i": 50,
+"j": 3
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "Dani touches it and grins all day.",
+"file": "audio/lines/a051.wav",
+"dur": 2.241,
+"i": 51,
+"j": 4
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "At lunch, she points at your coat.",
+"file": "audio/lines/a052.wav",
+"dur": 1.637,
+"i": 52,
+"j": 5
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"Why are your pockets always so fat?\"",
+"file": "audio/lines/a053.wav",
+"dur": 1.858,
+"i": 53,
+"j": 6
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "\"Snacks.\"",
+"file": "audio/lines/a054.wav",
+"dur": 0.65,
+"i": 54,
+"j": 7
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "She steals one. It's a note.",
+"file": "audio/lines/a055.wav",
+"dur": 1.925,
+"i": 55,
+"j": 8
+},
+{
+"part": 6,
+"sub": "Dani's haircut",
+"text": "You snatch it back before she opens it.",
+"file": "audio/lines/a056.wav",
+"dur": 2.125,
+"i": 56,
+"j": 9
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "On Monday night, Mom tries a new recipe.",
+"file": "audio/lines/a057.wav",
+"dur": 2.392,
+"i": 57,
+"j": 10
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "It is green, and something in it crunches.",
+"file": "audio/lines/a058.wav",
+"dur": 2.485,
+"i": 58,
+"j": 11
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "\"This tastes like a wet sock.\"",
+"file": "audio/lines/a059.wav",
+"dur": 1.66,
+"i": 59,
+"j": 12
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Mom's spoon stops halfway to her mouth.",
+"file": "audio/lines/a060.wav",
+"dur": 2.299,
+"i": 60,
+"j": 13
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Tap, tap.",
+"file": "audio/lines/a061.wav",
+"dur": 0.685,
+"i": 61,
+"j": 14
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "\"Mmm. Delicious.\"",
+"file": "audio/lines/a062.wav",
+"dur": 1.705,
+"i": 62,
+"j": 15
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "Mom beams and fills your bowl to the top.",
+"file": "audio/lines/a063.wav",
+"dur": 2.276,
+"i": 63,
+"j": 16
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "On Tuesday, she makes it again.",
+"file": "audio/lines/a064.wav",
+"dur": 1.707,
+"i": 64,
+"j": 17
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "On Wednesday, she makes a double pot.",
+"file": "audio/lines/a065.wav",
+"dur": 2.113,
+"i": 65,
+"j": 18
+},
+{
+"part": 6,
+"sub": "Mom's soup",
+"text": "You eat it every night with a big smile, because you said so.",
+"file": "audio/lines/a066.wav",
+"dur": 3.019,
+"i": 66,
+"j": 19
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "Every morning the driver eats the same egg sandwich at the red light.",
+"file": "audio/lines/a067.wav",
+"dur": 3.228,
+"i": 67,
+"j": 20
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "On Tuesday, his lunchbox is empty.",
+"file": "audio/lines/a068.wav",
+"dur": 2.415,
+"i": 68,
+"j": 21
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "He looks at it for a long time.",
+"file": "audio/lines/a069.wav",
+"dur": 1.649,
+"i": 69,
+"j": 22
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "You don't say anything this time.",
+"file": "audio/lines/a070.wav",
+"dur": 1.405,
+"i": 70,
+"j": 23
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "You just put your sandwich next to his ticket machine and sit down.",
+"file": "audio/lines/a071.wav",
+"dur": 3.32,
+"i": 71,
+"j": 24
+},
+{
+"part": 6,
+"sub": "The driver's lunch",
+"text": "At the next red light, he eats it in four bites.",
+"file": "audio/lines/a072.wav",
+"dur": 2.473,
+"i": 72,
+"j": 25
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "On Wednesday, you bend down for your pencil.",
+"file": "audio/lines/a073.wav",
+"dur": 2.322,
+"i": 73,
+"j": 26
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "A note slides out of your pocket.",
+"file": "audio/lines/a074.wav",
+"dur": 1.823,
+"i": 74,
+"j": 27
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "It stops under Ms. Lund's shoe.",
+"file": "audio/lines/a075.wav",
+"dur": 1.683,
+"i": 75,
+"j": 28
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "She picks it up.",
+"file": "audio/lines/a076.wav",
+"dur": 0.94,
+"i": 76,
+"j": 29
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "She opens it.",
+"file": "audio/lines/a077.wav",
+"dur": 0.836,
+"i": 77,
+"j": 30
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Your voice fills the room.",
+"file": "audio/lines/a078.wav",
+"dur": 1.451,
+"i": 78,
+"j": 31
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "\"Ms. Lund's hair looks like a broom in the wind.\"",
+"file": "audio/lines/a079.wav",
+"dur": 1.95,
+"i": 79,
+"j": 32
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Twenty-eight heads turn to you.",
+"file": "audio/lines/a080.wav",
+"dur": 1.498,
+"i": 80,
+"j": 33
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "You tap your lips. Twice. Three times.",
+"file": "audio/lines/a081.wav",
+"dur": 3.352,
+"i": 81,
+"j": 34
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Nothing.",
+"file": "audio/lines/a082.wav",
+"dur": 0.464,
+"i": 82,
+"j": 35
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "The power only takes back what you just said.",
+"file": "audio/lines/a083.wav",
+"dur": 2.136,
+"i": 83,
+"j": 36
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "That sentence is five days old.",
+"file": "audio/lines/a084.wav",
+"dur": 1.834,
+"i": 84,
+"j": 37
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "Ms. Lund smooths her hair.",
+"file": "audio/lines/a085.wav",
+"dur": 1.393,
+"i": 85,
+"j": 38
+},
+{
+"part": 6,
+"sub": "The note under the desk",
+"text": "You stay after class for a week, cleaning boards.",
+"file": "audio/lines/a086.wav",
+"dur": 2.856,
+"i": 86,
+"j": 39
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "On Thursday, a new kid stands at the front.",
+"file": "audio/lines/a087.wav",
+"dur": 2.496,
+"i": 87,
+"j": 40
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "His name is Benno.",
+"file": "audio/lines/a088.wav",
+"dur": 1.033,
+"i": 88,
+"j": 41
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Ms. Lund asks him to say hello.",
+"file": "audio/lines/a089.wav",
+"dur": 1.892,
+"i": 89,
+"j": 42
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Benno looks at her.",
+"file": "audio/lines/a090.wav",
+"dur": 1.01,
+"i": 90,
+"j": 43
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "\"Good morning, Grandma.\"",
+"file": "audio/lines/a091.wav",
+"dur": 1.254,
+"i": 91,
+"j": 44
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "The whole class laughs.",
+"file": "audio/lines/a092.wav",
+"dur": 1.509,
+"i": 92,
+"j": 45
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Benno's ears go red.",
+"file": "audio/lines/a093.wav",
+"dur": 1.498,
+"i": 93,
+"j": 46
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "You stand up.",
+"file": "audio/lines/a094.wav",
+"dur": 0.766,
+"i": 94,
+"j": 47
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "\"Good night, Grandpa!\"",
+"file": "audio/lines/a095.wav",
+"dur": 1.416,
+"i": 95,
+"j": 48
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "You say it to Ms. Lund, even louder.",
+"file": "audio/lines/a096.wav",
+"dur": 2.078,
+"i": 96,
+"j": 49
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Now everyone laughs at you.",
+"file": "audio/lines/a097.wav",
+"dur": 1.544,
+"i": 97,
+"j": 50
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Your hand rises to your lips.",
+"file": "audio/lines/a098.wav",
+"dur": 1.811,
+"i": 98,
+"j": 51
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "You put it in your pocket instead.",
+"file": "audio/lines/a099.wav",
+"dur": 1.625,
+"i": 99,
+"j": 52
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "Benno looks at you. A small smile.",
+"file": "audio/lines/a100.wav",
+"dur": 2.134,
+"i": 100,
+"j": 53
+},
+{
+"part": 6,
+"sub": "The new kid",
+"text": "At lunch, he sits down next to you.",
+"file": "audio/lines/a101.wav",
+"dur": 1.649,
+"i": 101,
+"j": 54
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Every morning, Kip asks about his rocket again.",
+"file": "audio/lines/a102.wav",
+"dur": 2.635,
+"i": 102,
+"j": 55
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Stop asking, Kip.\"",
+"file": "audio/lines/a103.wav",
+"dur": 1.707,
+"i": 103,
+"j": 56
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Tap, tap.",
+"file": "audio/lines/a104.wav",
+"dur": 0.766,
+"i": 104,
+"j": 57
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Rockets are for babies.\"",
+"file": "audio/lines/a105.wav",
+"dur": 1.382,
+"i": 105,
+"j": 58
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Tap, tap.",
+"file": "audio/lines/a106.wav",
+"dur": 0.72,
+"i": 106,
+"j": 59
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "And every morning, all he hears is \"Ask me later.\"",
+"file": "audio/lines/a107.wav",
+"dur": 2.682,
+"i": 107,
+"j": 60
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Sometimes the wrong words are the nice ones.",
+"file": "audio/lines/a108.wav",
+"dur": 2.334,
+"i": 108,
+"j": 61
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Kip's rocket has a yellow moon now.",
+"file": "audio/lines/a109.wav",
+"dur": 1.985,
+"i": 109,
+"j": 62
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "For once, you really look.",
+"file": "audio/lines/a110.wav",
+"dur": 1.509,
+"i": 110,
+"j": 63
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Kip, that's actually really good.\"",
+"file": "audio/lines/a111.wav",
+"dur": 1.892,
+"i": 111,
+"j": 64
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "The doorbell rings. Dani is standing there.",
+"file": "audio/lines/a112.wav",
+"dur": 2.715,
+"i": 112,
+"j": 65
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Really good? Aww.\"",
+"file": "audio/lines/a113.wav",
+"dur": 1.298,
+"i": 113,
+"j": 66
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Your face gets hot.",
+"file": "audio/lines/a114.wav",
+"dur": 1.138,
+"i": 114,
+"j": 67
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Tap, tap.",
+"file": "audio/lines/a115.wav",
+"dur": 0.685,
+"i": 115,
+"j": 68
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Kip didn't hear a thing.",
+"file": "audio/lines/a116.wav",
+"dur": 1.161,
+"i": 116,
+"j": 69
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Ask me later.\"",
+"file": "audio/lines/a117.wav",
+"dur": 0.848,
+"i": 117,
+"j": 70
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Later, at bedtime, Kip trips on your bag.",
+"file": "audio/lines/a118.wav",
+"dur": 2.682,
+"i": 118,
+"j": 71
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"Sorry, Kip.\"",
+"file": "audio/lines/a119.wav",
+"dur": 1.01,
+"i": 119,
+"j": 72
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "It sounds silly. Tap, tap.",
+"file": "audio/lines/a120.wav",
+"dur": 2.1,
+"i": 120,
+"j": 73
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "\"I like the moon.\"",
+"file": "audio/lines/a121.wav",
+"dur": 1.033,
+"i": 121,
+"j": 74
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "Too soft. Tap, tap.",
+"file": "audio/lines/a122.wav",
+"dur": 1.716,
+"i": 122,
+"j": 75
+},
+{
+"part": 6,
+"sub": "The nice words go too",
+"text": "The shoebox now holds forty-seven notes.",
+"file": "audio/lines/a123.wav",
+"dur": 2.403,
+"i": 123,
+"j": 76
+},
+{
+"part": 7,
+"sub": "",
+"text": "Soon you never say the wrong thing.",
+"file": "audio/lines/a124.wav",
+"dur": 1.765,
+"i": 124,
+"j": 0
+},
+{
+"part": 7,
+"sub": "",
+"text": "Teachers love you, and parents want you at every dinner.",
+"file": "audio/lines/a125.wav",
+"dur": 2.775,
+"i": 125,
+"j": 1
+},
+{
+"part": 7,
+"sub": "",
+"text": "Even Grandpa calls to say you've become very polite.",
+"file": "audio/lines/a126.wav",
+"dur": 2.856,
+"i": 126,
+"j": 2
+},
+{
+"part": 7,
+"sub": "",
+"text": "Benno asks you to help him practise saying hello.",
+"file": "audio/lines/a127.wav",
+"dur": 2.426,
+"i": 127,
+"j": 3
+},
+{
+"part": 7,
+"sub": "",
+"text": "You stand in the corridor and he says it to the wall, twenty times, until it sounds right.",
+"file": "audio/lines/a128.wav",
+"dur": 4.969,
+"i": 128,
+"j": 4
+},
+{
+"part": 7,
+"sub": "",
+"text": "Ms. Lund chooses you to host the school show.",
+"file": "audio/lines/a129.wav",
+"dur": 2.148,
+"i": 129,
+"j": 5
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"Friday night. Every family will be there.\"",
+"file": "audio/lines/a130.wav",
+"dur": 2.552,
+"i": 130,
+"j": 6
+},
+{
+"part": 7,
+"sub": "",
+"text": "You practise in the empty hall.",
+"file": "audio/lines/a131.wav",
+"dur": 1.625,
+"i": 131,
+"j": 7
+},
+{
+"part": 7,
+"sub": "",
+"text": "Every wrong word gets tapped away.",
+"file": "audio/lines/a132.wav",
+"dur": 1.858,
+"i": 132,
+"j": 8
+},
+{
+"part": 7,
+"sub": "",
+"text": "Twenty-three notes in one practice.",
+"file": "audio/lines/a133.wav",
+"dur": 2.043,
+"i": 133,
+"j": 9
+},
+{
+"part": 7,
+"sub": "",
+"text": "At the end, a perfect speech.",
+"file": "audio/lines/a134.wav",
+"dur": 2.078,
+"i": 134,
+"j": 10
+},
+{
+"part": 7,
+"sub": "",
+"text": "The cleaner leans on his mop and claps.",
+"file": "audio/lines/a135.wav",
+"dur": 2.171,
+"i": 135,
+"j": 11
+},
+{
+"part": 7,
+"sub": "",
+"text": "Through the little window in the door, Kip watches you with his pencil in his hand.",
+"file": "audio/lines/a136.wav",
+"dur": 3.657,
+"i": 136,
+"j": 12
+},
+{
+"part": 7,
+"sub": "",
+"text": "At the bakery, the baker gives you a free croissant.",
+"file": "audio/lines/a137.wav",
+"dur": 2.438,
+"i": 137,
+"j": 13
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"The most polite kid in town.\"",
+"file": "audio/lines/a138.wav",
+"dur": 1.672,
+"i": 138,
+"j": 14
+},
+{
+"part": 7,
+"sub": "",
+"text": "Under your bed, the shoebox holds two hundred and twelve notes.",
+"file": "audio/lines/a139.wav",
+"dur": 3.46,
+"i": 139,
+"j": 15
+},
+{
+"part": 7,
+"sub": "",
+"text": "The lid won't close anymore.",
+"file": "audio/lines/a140.wav",
+"dur": 1.579,
+"i": 140,
+"j": 16
+},
+{
+"part": 7,
+"sub": "",
+"text": "Kip stands at your door.",
+"file": "audio/lines/a141.wav",
+"dur": 1.254,
+"i": 141,
+"j": 17
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"My rocket will be in the show. On the art wall.\"",
+"file": "audio/lines/a142.wav",
+"dur": 2.529,
+"i": 142,
+"j": 18
+},
+{
+"part": 7,
+"sub": "",
+"text": "He waits.",
+"file": "audio/lines/a143.wav",
+"dur": 0.546,
+"i": 143,
+"j": 19
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"Will you say something about it?\"",
+"file": "audio/lines/a144.wav",
+"dur": 1.219,
+"i": 144,
+"j": 20
+},
+{
+"part": 7,
+"sub": "",
+"text": "\"We'll see.\"",
+"file": "audio/lines/a145.wav",
+"dur": 0.743,
+"i": 145,
+"j": 21
+},
+{
+"part": 8,
+"sub": "",
+"text": "On Thursday, your bedroom door is open.",
+"file": "audio/lines/a146.wav",
+"dur": 2.415,
+"i": 146,
+"j": 0
+},
+{
+"part": 8,
+"sub": "",
+"text": "Kip sits on the floor.",
+"file": "audio/lines/a147.wav",
+"dur": 1.3,
+"i": 147,
+"j": 1
+},
+{
+"part": 8,
+"sub": "",
+"text": "The shoebox is open beside him.",
+"file": "audio/lines/a148.wav",
+"dur": 1.985,
+"i": 148,
+"j": 2
+},
+{
+"part": 8,
+"sub": "",
+"text": "He has opened three notes.",
+"file": "audio/lines/a149.wav",
+"dur": 1.509,
+"i": 149,
+"j": 3
+},
+{
+"part": 8,
+"sub": "",
+"text": "Your voice comes out of each one.",
+"file": "audio/lines/a150.wav",
+"dur": 1.753,
+"i": 150,
+"j": 4
+},
+{
+"part": 8,
+"sub": "",
+"text": "\"It looks like a carrot with legs.\"",
+"file": "audio/lines/a151.wav",
+"dur": 1.614,
+"i": 151,
+"j": 5
+},
+{
+"part": 8,
+"sub": "",
+"text": "\"Stop asking, Kip.\"",
+"file": "audio/lines/a152.wav",
+"dur": 1.486,
+"i": 152,
+"j": 6
+},
+{
+"part": 8,
+"sub": "",
+"text": "\"Rockets are for babies.\"",
+"file": "audio/lines/a153.wav",
+"dur": 1.382,
+"i": 153,
+"j": 7
+},
+{
+"part": 8,
+"sub": "",
+"text": "Kip doesn't cry.",
+"file": "audio/lines/a154.wav",
+"dur": 0.871,
+"i": 154,
+"j": 8
+},
+{
+"part": 8,
+"sub": "",
+"text": "He puts the three notes back in the box, very neatly, one by one.",
+"file": "audio/lines/a155.wav",
+"dur": 3.808,
+"i": 155,
+"j": 9
+},
+{
+"part": 8,
+"sub": "",
+"text": "Then he stands up, walks past you, and closes his door.",
+"file": "audio/lines/a156.wav",
+"dur": 3.379,
+"i": 156,
+"j": 10
+},
+{
+"part": 8,
+"sub": "",
+"text": "You knock twice. He doesn't answer.",
+"file": "audio/lines/a157.wav",
+"dur": 2.216,
+"i": 157,
+"j": 11
+},
+{
+"part": 8,
+"sub": "",
+"text": "At dinner, his chair is empty.",
+"file": "audio/lines/a158.wav",
+"dur": 1.95,
+"i": 158,
+"j": 12
+},
+{
+"part": 8,
+"sub": "",
+"text": "Mom looks at you. \"What happened?\"",
+"file": "audio/lines/a159.wav",
+"dur": 1.693,
+"i": 159,
+"j": 13
+},
+{
+"part": 8,
+"sub": "",
+"text": "You open your mouth, and for once nothing comes out.",
+"file": "audio/lines/a160.wav",
+"dur": 2.705,
+"i": 160,
+"j": 14
+},
+{
+"part": 8,
+"sub": "",
+"text": "The fridge door is empty too.",
+"file": "audio/lines/a161.wav",
+"dur": 1.73,
+"i": 161,
+"j": 15
+},
+{
+"part": 8,
+"sub": "",
+"text": "You find the rocket in the kitchen bin, folded in four.",
+"file": "audio/lines/a162.wav",
+"dur": 2.786,
+"i": 162,
+"j": 16
+},
+{
+"part": 8,
+"sub": "",
+"text": "You take it out.",
+"file": "audio/lines/a163.wav",
+"dur": 0.731,
+"i": 163,
+"j": 17
+},
+{
+"part": 8,
+"sub": "",
+"text": "You flatten it with your hand.",
+"file": "audio/lines/a164.wav",
+"dur": 1.544,
+"i": 164,
+"j": 18
+},
+{
+"part": 9,
+"sub": "",
+"text": "Friday night. Two hundred parents.",
+"file": "audio/lines/a165.wav",
+"dur": 2.192,
+"i": 165,
+"j": 0
+},
+{
+"part": 9,
+"sub": "",
+"text": "Kip sits in the last row with Mom.",
+"file": "audio/lines/a166.wav",
+"dur": 1.8,
+"i": 166,
+"j": 1
+},
+{
+"part": 9,
+"sub": "",
+"text": "He doesn't look at you.",
+"file": "audio/lines/a167.wav",
+"dur": 1.045,
+"i": 167,
+"j": 2
+},
+{
+"part": 9,
+"sub": "",
+"text": "Your speech is perfect. Not one tap.",
+"file": "audio/lines/a168.wav",
+"dur": 2.192,
+"i": 168,
+"j": 3
+},
+{
+"part": 9,
+"sub": "",
+"text": "Then the art wall comes up on the big screen.",
+"file": "audio/lines/a169.wav",
+"dur": 2.67,
+"i": 169,
+"j": 4
+},
+{
+"part": 9,
+"sub": "",
+"text": "One rocket, with four fold lines across it.",
+"file": "audio/lines/a170.wav",
+"dur": 2.694,
+"i": 170,
+"j": 5
+},
+{
+"part": 9,
+"sub": "",
+"text": "A boy in the front row giggles.",
+"file": "audio/lines/a171.wav",
+"dur": 2.055,
+"i": 171,
+"j": 6
+},
+{
+"part": 9,
+"sub": "",
+"text": "Then a few more.",
+"file": "audio/lines/a172.wav",
+"dur": 0.801,
+"i": 172,
+"j": 7
+},
+{
+"part": 9,
+"sub": "",
+"text": "Kip slides down in his chair.",
+"file": "audio/lines/a173.wav",
+"dur": 1.683,
+"i": 173,
+"j": 8
+},
+{
+"part": 9,
+"sub": "",
+"text": "Your card says: \"Thank you and good night.\"",
+"file": "audio/lines/a174.wav",
+"dur": 2.543,
+"i": 174,
+"j": 9
+},
+{
+"part": 9,
+"sub": "",
+"text": "You put the card down.",
+"file": "audio/lines/a175.wav",
+"dur": 0.975,
+"i": 175,
+"j": 10
+},
+{
+"part": 9,
+"sub": "",
+"text": "\"My brother Kip drew that rocket.\"",
+"file": "audio/lines/a176.wav",
+"dur": 1.556,
+"i": 176,
+"j": 11
+},
+{
+"part": 9,
+"sub": "",
+"text": "\"He's seven.\"",
+"file": "audio/lines/a177.wav",
+"dur": 0.65,
+"i": 177,
+"j": 12
+},
+{
+"part": 9,
+"sub": "",
+"text": "\"It's the best thing in this room.\"",
+"file": "audio/lines/a178.wav",
+"dur": 1.474,
+"i": 178,
+"j": 13
+},
+{
+"part": 9,
+"sub": "",
+"text": "The hall goes quiet.",
+"file": "audio/lines/a179.wav",
+"dur": 1.289,
+"i": 179,
+"j": 14
+},
+{
+"part": 9,
+"sub": "",
+"text": "Your face turns as red as the rocket.",
+"file": "audio/lines/a180.wav",
+"dur": 1.962,
+"i": 180,
+"j": 15
+},
+{
+"part": 9,
+"sub": "",
+"text": "Your hand rises to your lips.",
+"file": "audio/lines/a181.wav",
+"dur": 1.649,
+"i": 181,
+"j": 16
+},
+{
+"part": 9,
+"sub": "",
+"text": "Five seconds. Four. Three.",
+"file": "audio/lines/a182.wav",
+"dur": 2.423,
+"i": 182,
+"j": 17
+},
+{
+"part": 9,
+"sub": "",
+"text": "Your hand goes down.",
+"file": "audio/lines/a183.wav",
+"dur": 1.149,
+"i": 183,
+"j": 18
+},
+{
+"part": 9,
+"sub": "",
+"text": "Two. One.",
+"file": "audio/lines/a184.wav",
+"dur": 0.776,
+"i": 184,
+"j": 19
+},
+{
+"part": 9,
+"sub": "",
+"text": "It stays said.",
+"file": "audio/lines/a185.wav",
+"dur": 0.929,
+"i": 185,
+"j": 20
+},
+{
+"part": 9,
+"sub": "",
+"text": "In the last row, Kip sits up.",
+"file": "audio/lines/a186.wav",
+"dur": 1.625,
+"i": 186,
+"j": 21
+},
+{
+"part": 10,
+"sub": "",
+"text": "That night, Kip knocks on your door.",
+"file": "audio/lines/a187.wav",
+"dur": 1.776,
+"i": 187,
+"j": 0
+},
+{
+"part": 10,
+"sub": "",
+"text": "He is holding the shoebox.",
+"file": "audio/lines/a188.wav",
+"dur": 1.382,
+"i": 188,
+"j": 1
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Are there more?\"",
+"file": "audio/lines/a189.wav",
+"dur": 0.639,
+"i": 189,
+"j": 2
+},
+{
+"part": 10,
+"sub": "",
+"text": "You sit on the floor together.",
+"file": "audio/lines/a190.wav",
+"dur": 1.242,
+"i": 190,
+"j": 3
+},
+{
+"part": 10,
+"sub": "",
+"text": "He opens one.",
+"file": "audio/lines/a191.wav",
+"dur": 0.836,
+"i": 191,
+"j": 4
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Kip, that's actually really good.\"",
+"file": "audio/lines/a192.wav",
+"dur": 1.858,
+"i": 192,
+"j": 5
+},
+{
+"part": 10,
+"sub": "",
+"text": "He opens another.",
+"file": "audio/lines/a193.wav",
+"dur": 0.94,
+"i": 193,
+"j": 6
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"I like the moon.\"",
+"file": "audio/lines/a194.wav",
+"dur": 1.057,
+"i": 194,
+"j": 7
+},
+{
+"part": 10,
+"sub": "",
+"text": "Another.",
+"file": "audio/lines/a195.wav",
+"dur": 0.499,
+"i": 195,
+"j": 8
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Sorry, Kip.\"",
+"file": "audio/lines/a196.wav",
+"dur": 1.115,
+"i": 196,
+"j": 9
+},
+{
+"part": 10,
+"sub": "",
+"text": "Kip makes two piles.",
+"file": "audio/lines/a197.wav",
+"dur": 1.254,
+"i": 197,
+"j": 10
+},
+{
+"part": 10,
+"sub": "",
+"text": "The mean notes go in the bin.",
+"file": "audio/lines/a198.wav",
+"dur": 1.382,
+"i": 198,
+"j": 11
+},
+{
+"part": 10,
+"sub": "",
+"text": "The nice notes go in his pyjama pocket.",
+"file": "audio/lines/a199.wav",
+"dur": 2.067,
+"i": 199,
+"j": 12
+},
+{
+"part": 10,
+"sub": "",
+"text": "He opens one more.",
+"file": "audio/lines/a200.wav",
+"dur": 1.115,
+"i": 200,
+"j": 13
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Thanks. Love you.\"",
+"file": "audio/lines/a201.wav",
+"dur": 1.171,
+"i": 201,
+"j": 14
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"Who is that for?\"",
+"file": "audio/lines/a202.wav",
+"dur": 0.789,
+"i": 202,
+"j": 15
+},
+{
+"part": 10,
+"sub": "",
+"text": "\"The bus driver.\"",
+"file": "audio/lines/a203.wav",
+"dur": 0.94,
+"i": 203,
+"j": 16
+},
+{
+"part": 10,
+"sub": "",
+"text": "Kip laughs so hard he snorts.",
+"file": "audio/lines/a204.wav",
+"dur": 2.159,
+"i": 204,
+"j": 17
+},
+{
+"part": 10,
+"sub": "",
+"text": "He falls asleep on your floor, holding thirty-one notes.",
+"file": "audio/lines/a205.wav",
+"dur": 3.007,
+"i": 205,
+"j": 18
+},
+{
+"part": 11,
+"sub": "",
+"text": "On Monday morning, the big green pot is back on the stove.",
+"file": "audio/lines/a206.wav",
+"dur": 3.216,
+"i": 206,
+"j": 0
+},
+{
+"part": 11,
+"sub": "",
+"text": "Mom lifts the ladle and looks at you.",
+"file": "audio/lines/a207.wav",
+"dur": 1.858,
+"i": 207,
+"j": 1
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Mom, honestly? It tastes like a wet sock.\"",
+"file": "audio/lines/a208.wav",
+"dur": 2.866,
+"i": 208,
+"j": 2
+},
+{
+"part": 11,
+"sub": "",
+"text": "Mom stares at you, then she laughs until she has to sit down.",
+"file": "audio/lines/a209.wav",
+"dur": 3.506,
+"i": 209,
+"j": 3
+},
+{
+"part": 11,
+"sub": "",
+"text": "She pours the whole pot away, and Kip cheers with his spoon in the air.",
+"file": "audio/lines/a210.wav",
+"dur": 4.017,
+"i": 210,
+"j": 4
+},
+{
+"part": 11,
+"sub": "",
+"text": "At school, the rocket hangs by the front door.",
+"file": "audio/lines/a211.wav",
+"dur": 2.508,
+"i": 211,
+"j": 5
+},
+{
+"part": 11,
+"sub": "",
+"text": "Ms. Lund put it in a frame.",
+"file": "audio/lines/a212.wav",
+"dur": 1.521,
+"i": 212,
+"j": 6
+},
+{
+"part": 11,
+"sub": "",
+"text": "In class, a line forms at your desk.",
+"file": "audio/lines/a213.wav",
+"dur": 2.392,
+"i": 213,
+"j": 7
+},
+{
+"part": 11,
+"sub": "",
+"text": "Every kid holds a drawing.",
+"file": "audio/lines/a214.wav",
+"dur": 1.521,
+"i": 214,
+"j": 8
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Say something about mine.\"",
+"file": "audio/lines/a215.wav",
+"dur": 1.265,
+"i": 215,
+"j": 9
+},
+{
+"part": 11,
+"sub": "",
+"text": "Benno holds up a horse with five legs.",
+"file": "audio/lines/a216.wav",
+"dur": 2.241,
+"i": 216,
+"j": 10
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"The fifth leg is my favourite.\"",
+"file": "audio/lines/a217.wav",
+"dur": 1.544,
+"i": 217,
+"j": 11
+},
+{
+"part": 11,
+"sub": "",
+"text": "No tap.",
+"file": "audio/lines/a218.wav",
+"dur": 0.65,
+"i": 218,
+"j": 12
+},
+{
+"part": 11,
+"sub": "",
+"text": "Dani points at her hair.",
+"file": "audio/lines/a219.wav",
+"dur": 1.347,
+"i": 219,
+"j": 13
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Now say what you really think.\"",
+"file": "audio/lines/a220.wav",
+"dur": 1.521,
+"i": 220,
+"j": 14
+},
+{
+"part": 11,
+"sub": "",
+"text": "You open your mouth.",
+"file": "audio/lines/a221.wav",
+"dur": 0.952,
+"i": 221,
+"j": 15
+},
+{
+"part": 11,
+"sub": "",
+"text": "You close it again.",
+"file": "audio/lines/a222.wav",
+"dur": 0.94,
+"i": 222,
+"j": 16
+},
+{
+"part": 11,
+"sub": "",
+"text": "\"Snacks?\"",
+"file": "audio/lines/a223.wav",
+"dur": 0.604,
+"i": 223,
+"j": 17
+},
+{
+"part": 12,
+"sub": "",
+"text": "Kip rides the bus with you now.",
+"file": "audio/lines/a224.wav",
+"dur": 1.73,
+"i": 224,
+"j": 0
+},
+{
+"part": 12,
+"sub": "",
+"text": "He whispers something to the driver.",
+"file": "audio/lines/a225.wav",
+"dur": 1.66,
+"i": 225,
+"j": 1
+},
+{
+"part": 12,
+"sub": "",
+"text": "The driver looks at you.",
+"file": "audio/lines/a226.wav",
+"dur": 1.126,
+"i": 226,
+"j": 2
+},
+{
+"part": 12,
+"sub": "",
+"text": "\"Love you too, kid.\"",
+"file": "audio/lines/a227.wav",
+"dur": 1.324,
+"i": 227,
+"j": 3
+},
+{
+"part": 12,
+"sub": "",
+"text": "The two old ladies turn around.",
+"file": "audio/lines/a228.wav",
+"dur": 1.672,
+"i": 228,
+"j": 4
+},
+{
+"part": 12,
+"sub": "",
+"text": "Your hand rises to your lips.",
+"file": "audio/lines/a229.wav",
+"dur": 1.741,
+"i": 229,
+"j": 5
+},
+{
+"part": 12,
+"sub": "",
+"text": "And you leave it there.",
+"file": "audio/lines/a230.wav",
+"dur": 0.882,
+"i": 230,
+"j": 6
+}
+]

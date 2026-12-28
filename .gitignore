@@ -6,4 +6,4 @@ previews/
 audio/*.wav
 !audio/lines/
 shorts/
-stories/*/mix.wav
+stories/*/mix*.wav

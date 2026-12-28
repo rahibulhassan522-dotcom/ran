@@ -1,0 +1,122 @@
+[
+{
+"part": 1,
+"sub": 0,
+"j": 0,
+"text": "¿Y si cada hipo regresara el tiempo tres segundos?",
+"file": "stories/hic/audio_es/l00.wav",
+"dur": 2.857
+},
+{
+"part": 1,
+"sub": 0,
+"j": 1,
+"text": "En el desayuno, tiras tu jugo.",
+"file": "stories/hic/audio_es/l01.wav",
+"dur": 2.716
+},
+{
+"part": 1,
+"sub": 0,
+"j": 2,
+"text": "¡Hip!",
+"file": "stories/hic/audio_es/l02.wav",
+"dur": 0.343
+},
+{
+"part": 1,
+"sub": 0,
+"j": 3,
+"text": "El jugo salta de vuelta al vaso.",
+"file": "stories/hic/audio_es/l03.wav",
+"dur": 2.066
+},
+{
+"part": 1,
+"sub": 0,
+"j": 4,
+"text": "En clase, la maestra Lund pregunta cuánto es siete más cinco.",
+"file": "stories/hic/audio_es/l04.wav",
+"dur": 4.338
+},
+{
+"part": 1,
+"sub": 0,
+"j": 5,
+"text": "\"Trece.\"",
+"file": "stories/hic/audio_es/l05.wav",
+"dur": 0.651
+},
+{
+"part": 1,
+"sub": 0,
+"j": 6,
+"text": "¡Hip!",
+"file": "stories/hic/audio_es/l06.wav",
+"dur": 0.32
+},
+{
+"part": 1,
+"sub": 0,
+"j": 7,
+"text": "\"Doce.\" Ella sonríe.",
+"file": "stories/hic/audio_es/l07.wav",
+"dur": 1.889
+},
+{
+"part": 1,
+"sub": 0,
+"j": 8,
+"text": "Pero el hipo no se detiene.",
+"file": "stories/hic/audio_es/l08.wav",
+"dur": 1.384
+},
+{
+"part": 1,
+"sub": 0,
+"j": 9,
+"text": "¡Hip! ¡Hip! ¡Hip!",
+"file": "stories/hic/audio_es/l09.wav",
+"dur": 1.276
+},
+{
+"part": 1,
+"sub": 0,
+"j": 10,
+"text": "Te sientas en la misma silla cuarenta veces seguidas.",
+"file": "stories/hic/audio_es/l10.wav",
+"dur": 2.753
+},
+{
+"part": 1,
+"sub": 0,
+"j": 11,
+"text": "Después de clases, Kip se acerca por detrás.",
+"file": "stories/hic/audio_es/l11.wav",
+"dur": 2.998
+},
+{
+"part": 1,
+"sub": 0,
+"j": 12,
+"text": "\"¡Bu!\"",
+"file": "stories/hic/audio_es/l12.wav",
+"dur": 0.277
+},
+{
+"part": 1,
+"sub": 0,
+"j": 13,
+"text": "El hipo se detiene.",
+"file": "stories/hic/audio_es/l13.wav",
+"dur": 1.421
+},
+{
+"part": 1,
+"sub": 0,
+"j": 14,
+"text": "Pero tu jugo sale volando. Y esta vez, se queda en el piso.",
+"file": "stories/hic/audio_es/l14.wav",
+"dur": 4.249
+}
+]

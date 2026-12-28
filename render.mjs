@@ -23,10 +23,10 @@ const grab = async (t) => {
 };
 if (mode === 'info') {
   const tl = await page.evaluate(() => window.TL);
-  fs.writeFileSync(STORY ? `stories/${STORY}/timeline.json` : `timeline${SUF}.json`, JSON.stringify(tl));
+  fs.writeFileSync(STORY ? `stories/${STORY}/timeline${SUF}.json` : `timeline${SUF}.json`, JSON.stringify(tl));
   console.log('total', await page.evaluate(() => window.TOTAL));
 } else if (mode === 'events') {
-  fs.writeFileSync(STORY ? `stories/${STORY}/events.json` : `events${SUF}.json`, JSON.stringify(await page.evaluate(() => window.scanEvents())));
+  fs.writeFileSync(STORY ? `stories/${STORY}/events${SUF}.json` : `events${SUF}.json`, JSON.stringify(await page.evaluate(() => window.scanEvents())));
   console.log('events written');
 } else if (mode === 'thumb') {
   fs.mkdirSync('previews', { recursive: true });
@@ -44,7 +44,7 @@ if (mode === 'info') {
 } else if (mode === 'all') {
   // STORY=name node render.mjs all [i0 step] -> shorts/name/fNNNNN.png (whole story, portrait 1080x1920, 24 fps)
   const [i0 = 0, step = 1] = rest; const total = await page.evaluate(() => window.TOTAL);
-  const dir = `shorts/${STORY}`; fs.mkdirSync(dir, { recursive: true });
+  const dir = `shorts/${STORY}${SUF}`; fs.mkdirSync(dir, { recursive: true });
   const n = Math.round(total * 24); fs.writeFileSync(`${dir}/range.json`, JSON.stringify({ a: 0, b: total, n }));
   for (let i = +i0; i < n; i += +step) {
     const f = `${dir}/f${String(i).padStart(5, '0')}.png`; if (fs.existsSync(f)) continue;
@@ -61,7 +61,7 @@ if (mode === 'info') {
     fs.writeFileSync(f, await grab(a + i / 24));
   }
 } else if (mode === 'stills') {
-  const PDIR = STORY ? `previews/${STORY}` : 'previews'; fs.mkdirSync(PDIR, { recursive: true });
+  const PDIR = STORY ? `previews/${STORY}${SUF}` : 'previews'; fs.mkdirSync(PDIR, { recursive: true });
   const tl = await page.evaluate(() => window.TL);
   for (const a of rest) {
     let t = +a;

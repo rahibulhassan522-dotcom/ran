@@ -4,7 +4,7 @@ import { beginFrame, PRE } from './world.js';
 const q = new URLSearchParams(location.search);
 const LANG = q.get('lang');
 const STORY = q.get('story');
-const lines = await (await fetch(STORY ? `./stories/${STORY}/lines.json` : LANG ? `./lines_${LANG}.json` : './lines.json')).json();
+const lines = await (await fetch(STORY ? `./stories/${STORY}/lines${LANG ? '_' + LANG : ''}.json` : LANG ? `./lines_${LANG}.json` : './lines.json')).json();
 const shots = {};
 if (STORY) Object.assign(shots, (await import(`./stories/${STORY}/shots.js`)).default);
 else for (const m of ['p01', 'p02', 'p03', 'p04', 'p05', 'p06a', 'p06b', 'p07', 'p08', 'p09', 'p10', 'p11', 'p12']) {

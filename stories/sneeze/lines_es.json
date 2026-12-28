@@ -1,0 +1,114 @@
+[
+{
+"part": 1,
+"sub": 0,
+"j": 0,
+"text": "¿Y si cada estornudo te cambiara de lugar con la persona más cercana?",
+"file": "stories/sneeze/audio_es/l00.wav",
+"dur": 3.822
+},
+{
+"part": 1,
+"sub": 0,
+"j": 1,
+"text": "En el autobús, te empieza a picar la nariz.",
+"file": "stories/sneeze/audio_es/l01.wav",
+"dur": 2.758
+},
+{
+"part": 1,
+"sub": 0,
+"j": 2,
+"text": "¡Achís!",
+"file": "stories/sneeze/audio_es/l02.wav",
+"dur": 0.63
+},
+{
+"part": 1,
+"sub": 0,
+"j": 3,
+"text": "Ahora estás en el asiento del conductor. Y el conductor tiene tu mochila.",
+"file": "stories/sneeze/audio_es/l03.wav",
+"dur": 5.367
+},
+{
+"part": 1,
+"sub": 0,
+"j": 4,
+"text": "¡Achís! De vuelta.",
+"file": "stories/sneeze/audio_es/l04.wav",
+"dur": 1.801
+},
+{
+"part": 1,
+"sub": 0,
+"j": 5,
+"text": "En clase, el polvo del gis te hace cosquillas.",
+"file": "stories/sneeze/audio_es/l05.wav",
+"dur": 3.078
+},
+{
+"part": 1,
+"sub": 0,
+"j": 6,
+"text": "¡Achís!",
+"file": "stories/sneeze/audio_es/l06.wav",
+"dur": 0.573
+},
+{
+"part": 1,
+"sub": 0,
+"j": 7,
+"text": "Ahora estás en el pizarrón. Y la maestra Lund está apretada en tu pupitre.",
+"file": "stories/sneeze/audio_es/l07.wav",
+"dur": 4.839
+},
+{
+"part": 1,
+"sub": 0,
+"j": 8,
+"text": "Levanta la mano para hacer una pregunta.",
+"file": "stories/sneeze/audio_es/l08.wav",
+"dur": 2.269
+},
+{
+"part": 1,
+"sub": 0,
+"j": 9,
+"text": "En la panadería, la harina te hace cosquillas.",
+"file": "stories/sneeze/audio_es/l09.wav",
+"dur": 2.724
+},
+{
+"part": 1,
+"sub": 0,
+"j": 10,
+"text": "¡Achís!",
+"file": "stories/sneeze/audio_es/l10.wav",
+"dur": 0.619
+},
+{
+"part": 1,
+"sub": 0,
+"j": 11,
+"text": "Ahora estás detrás del mostrador. Y el panadero compra su propio pan.",
+"file": "stories/sneeze/audio_es/l11.wav",
+"dur": 5.219
+},
+{
+"part": 1,
+"sub": 0,
+"j": 12,
+"text": "A la hora de dormir, estornudas junto a Kip.",
+"file": "stories/sneeze/audio_es/l12.wav",
+"dur": 2.913
+},
+{
+"part": 1,
+"sub": 0,
+"j": 13,
+"text": "Ahora Kip tiene tu tarea. Y tú tienes su osito de peluche.",
+"file": "stories/sneeze/audio_es/l13.wav",
+"dur": 5.131
+}
+]

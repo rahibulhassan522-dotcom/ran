@@ -1,8 +1,8 @@
 # Shorts mix: narration + soft effects + room beds -> stories/NAME/mix.wav (48 kHz stereo, -14 LUFS)
 # python3 tools/mix_story.py NAME
 import json, wave, sys, subprocess, os, numpy as np
-NAME = sys.argv[1]; D = f'stories/{NAME}'
-T = json.load(open(f'{D}/timeline.json')); E = {e['key']: e for e in json.load(open(f'{D}/events.json'))}
+NAME = sys.argv[1]; D = f'stories/{NAME}'; SUF = sys.argv[2] if len(sys.argv) > 2 else ''  # '' or '_es'
+T = json.load(open(f'{D}/timeline{SUF}.json')); E = {e['key']: e for e in json.load(open(f'{D}/events{SUF}.json'))}
 SR = 22050; PRE = 0.12
 total = T[-1]['a'] + T[-1]['d']; N = int((total + 0.5) * SR)
 voice = np.zeros(N, np.float32); fx = np.zeros(N, np.float32); bed = np.zeros(N, np.float32)
@@ -105,12 +105,12 @@ if NAME == 'sorry':  # flowers popping while walking, bees buzzing
     while t < s['a'] + s['d'] - 0.2: put(fx, t, pop(), db(-20)); t += 0.9
     s = key['1.9']; put(fx, s['a'], buzz(s['d']), db(-26))
 out = np.clip(voice + fx + bed, -1, 1)
-w = wave.open(f'{D}/mix_raw.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes()); w.close()
+w = wave.open(f'{D}/mix_raw{SUF}.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes()); w.close()
 def lufs(f): r = subprocess.run(['ffmpeg', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; return float([l for l in r.splitlines() if 'I:' in l][-1].split()[1])
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/mix_raw.wav', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', '-ac', '2', f'{D}/mix_n.wav'], check=True)
-g = -14 - lufs(f'{D}/mix_n.wav')
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/mix_n.wav', '-af', f'volume={g:.2f}dB,alimiter=limit=0.89', f'{D}/mix.wav'], check=True)
-g2 = -14 - lufs(f'{D}/mix.wav')  # second pass, no limiter, lands on -14
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/mix.wav', '-af', f'volume={g2:.2f}dB', f'{D}/mix2.wav'], check=True); os.replace(f'{D}/mix2.wav', f'{D}/mix.wav')
-os.remove(f'{D}/mix_n.wav'); os.remove(f'{D}/mix_raw.wav')
-print(NAME, 'mix', round(total, 2), 's', 'LUFS', lufs(f'{D}/mix.wav'))
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/mix_raw{SUF}.wav', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', '-ac', '2', f'{D}/mix_n{SUF}.wav'], check=True)
+g = -14 - lufs(f'{D}/mix_n{SUF}.wav')
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/mix_n{SUF}.wav', '-af', f'volume={g:.2f}dB,alimiter=limit=0.89', f'{D}/mix{SUF}.wav'], check=True)
+g2 = -14 - lufs(f'{D}/mix{SUF}.wav')  # second pass, no limiter, lands on -14
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{D}/mix{SUF}.wav', '-af', f'volume={g2:.2f}dB', f'{D}/mix2{SUF}.wav'], check=True); os.replace(f'{D}/mix2{SUF}.wav', f'{D}/mix{SUF}.wav')
+os.remove(f'{D}/mix_n{SUF}.wav'); os.remove(f'{D}/mix_raw{SUF}.wav')
+print(NAME + SUF, 'mix', round(total, 2), 's', 'LUFS', lufs(f'{D}/mix{SUF}.wav'))

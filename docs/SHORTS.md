@@ -72,3 +72,67 @@ Then your little brother says sorry for the first time.
 **Tags:** what if, saying sorry, flower on head, apologize, animated short, wholesome story, kids story, siblings, little brother, cartoon, 3d animation, shorts, what if story
 
 Search note: a "grow 1 inch every time you say sorry" video exists; none with flowers found. This one is the least new of the four.
+
+---
+
+# Español (doblaje): short_*_es.mp4
+
+## 1. short_jar_es.mp4
+
+**Título:** ¿Y si pudieras guardar una risa en un frasco? 🫙😂
+
+**Descripción:**
+¿Y si pudieras atrapar una risa y guardarla para después? 🫙
+El peor chiste del abuelo. El resoplido más grande de Kip. Un frasco vacío.
+Y tres meses después, es justo lo que Kip necesita.
+
+#ysi #shorts #animación #historia #hermanos
+
+**Etiquetas:** y si, risa en un frasco, guardar una risa, animación corta, cuento para niños, hermanos, hermanito, historia bonita, caricatura, animación 3d, shorts, historias en español
+
+---
+
+## 2. short_hic_es.mp4
+
+**Título:** ¿Y si cada hipo regresara el tiempo 3 segundos? ⏪
+
+**Descripción:**
+¿Tiraste tu jugo? ¡Hip! ⏪ Nunca pasó.
+¿Respuesta equivocada en clase? ¡Hip! ⏪ Otra vez.
+Pero, ¿qué pasa cuando el hipo no se detiene...?
+
+#ysi #shorts #animación #divertido #hipo
+
+**Etiquetas:** y si, hipo, regresar el tiempo, viaje en el tiempo, animación corta, historia divertida, cuento para niños, escuela, caricatura, animación 3d, shorts, historias en español
+
+---
+
+## 3. short_sneeze_es.mp4
+
+**Título:** ¿Y si cada estornudo te cambiara de lugar con la persona más cercana? 🤧
+
+**Descripción:**
+¡Achís! Ahora manejas el autobús. 🚌
+¡Achís! Ahora tu maestra está sentada en tu pupitre.
+¡Achís! Ahora el panadero compra su propio pan.
+Cuidado con quién te paras al lado...
+
+#ysi #shorts #animación #divertido #estornudo
+
+**Etiquetas:** y si, estornudo, cambiar de lugar, intercambio, animación corta, historia divertida, cuento para niños, escuela, autobús, caricatura, animación 3d, shorts, historias en español
+
+---
+
+## 4. short_sorry_es.mp4
+
+**Título:** ¿Y si pedir perdón te hiciera crecer una flor en la cabeza? 🌼
+
+**Descripción:**
+Cada "perdón" = una flor nueva. 🌷
+¿Chocas con un amigo? ¡Pop! ¿Le pisas el pie a mamá? ¡Pop!
+Pronto tu cabeza es un jardín... y las abejas ya se dieron cuenta. 🐝
+Hasta que tu hermanito pide perdón por primera vez.
+
+#ysi #shorts #animación #historia #hermanos
+
+**Etiquetas:** y si, pedir perdón, flor en la cabeza, disculpas, animación corta, historia bonita, cuento para niños, hermanos, hermanito, caricatura, animación 3d, shorts, historias en español

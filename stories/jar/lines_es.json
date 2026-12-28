@@ -1,0 +1,106 @@
+[
+{
+"part": 1,
+"sub": 0,
+"j": 0,
+"text": "¿Y si pudieras guardar una risa en un frasco?",
+"file": "stories/jar/audio_es/l00.wav",
+"dur": 2.708
+},
+{
+"part": 1,
+"sub": 0,
+"j": 1,
+"text": "En la cena, el abuelo cuenta su peor chiste.",
+"file": "stories/jar/audio_es/l01.wav",
+"dur": 3.001
+},
+{
+"part": 1,
+"sub": 0,
+"j": 2,
+"text": "Todos se quejan.",
+"file": "stories/jar/audio_es/l02.wav",
+"dur": 1.028
+},
+{
+"part": 1,
+"sub": 0,
+"j": 3,
+"text": "Pero Kip se ríe tanto que resopla.",
+"file": "stories/jar/audio_es/l03.wav",
+"dur": 2.582
+},
+{
+"part": 1,
+"sub": 0,
+"j": 4,
+"text": "Le acercas un frasco vacío.",
+"file": "stories/jar/audio_es/l04.wav",
+"dur": 2.207
+},
+{
+"part": 1,
+"sub": 0,
+"j": 5,
+"text": "La risa vuela directo adentro.",
+"file": "stories/jar/audio_es/l05.wav",
+"dur": 2.031
+},
+{
+"part": 1,
+"sub": 0,
+"j": 6,
+"text": "Cierras la tapa. Bien fuerte.",
+"file": "stories/jar/audio_es/l06.wav",
+"dur": 2.724
+},
+{
+"part": 1,
+"sub": 0,
+"j": 7,
+"text": "Tres meses después, Kip está enfermo en cama.",
+"file": "stories/jar/audio_es/l07.wav",
+"dur": 3.099
+},
+{
+"part": 1,
+"sub": 0,
+"j": 8,
+"text": "Nada lo hace sonreír.",
+"file": "stories/jar/audio_es/l08.wav",
+"dur": 1.512
+},
+{
+"part": 1,
+"sub": 0,
+"j": 9,
+"text": "Te sientas a su lado y abres el frasco.",
+"file": "stories/jar/audio_es/l09.wav",
+"dur": 2.583
+},
+{
+"part": 1,
+"sub": 0,
+"j": 10,
+"text": "Su propio resoplido llena el cuarto.",
+"file": "stories/jar/audio_es/l10.wav",
+"dur": 2.515
+},
+{
+"part": 1,
+"sub": 0,
+"j": 11,
+"text": "Kip parpadea. Y se vuelve a reír.",
+"file": "stories/jar/audio_es/l11.wav",
+"dur": 3.131
+},
+{
+"part": 1,
+"sub": 0,
+"j": 12,
+"text": "Vas a necesitar un frasco más grande.",
+"file": "stories/jar/audio_es/l12.wav",
+"dur": 2.46
+}
+]

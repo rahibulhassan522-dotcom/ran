@@ -1,5 +1,5 @@
 // Builds every person and place once, and gives the shots a small toolbox.
-import { THREE, scene, camera, V, clamp, lerp, ss, pulse, resetPerson, reach, reachWorld, handWorld, face, talking, restArms, walkPath, place, seat, sit, sitCross, yawTo, wrapA, blinkAt } from './lib.js';
+import { THREE, scene, camera, V, clamp, lerp, ss, pulse, resetPerson, reach, reachWorld, handWorld, face, talking, restArms, walkPath, place, seat, sit, sitCross, yawTo, wrapA, blinkAt, FOVK } from './lib.js';
 import * as cast from './cast.js';
 import * as pl from './places.js';
 
@@ -34,6 +34,8 @@ PL.street.userData.isWorld = true;
 
 const allPeople = [...Object.values(C), ...KIDS, ...ADULTS];
 const allProps = Object.values(props).flatMap((p) => Array.isArray(p) ? p : [p]).filter(Boolean);
+// extra props (stories): hidden and detached at the start of every frame like the built-in ones
+export function registerProp(p) { allProps.push(p); p.visible = false; return p; }
 let current = null;
 
 // ---- per-frame reset ----
@@ -62,7 +64,7 @@ export function hold(p, P, side = 'R', rx = 0, ry = 0, rz = 0) { P.arms[side].gr
 export function cam(pos, look, fov = 40, push = 0.1, k = 0) {
   const p = V(...pos), l = V(...look);
   p.addScaledVector(l.clone().sub(p).normalize(), push * k);
-  camera.position.copy(p); camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(l);
+  camera.position.copy(p); camera.fov = FOVK === 1 ? fov : 2 * Math.atan(FOVK * Math.tan(fov * Math.PI / 360)) * 180 / Math.PI; camera.updateProjectionMatrix(); camera.lookAt(l);
 }
 export function headPos(P) { P.root.updateMatrixWorld(true); return P.head.getWorldPosition(V(0, 0, 0)); }
 // camera in front of a person: yaw offset (radians) from where they face, distance d, small rise

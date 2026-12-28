@@ -3,9 +3,11 @@ import { draw } from './lib.js';
 import { beginFrame, PRE } from './world.js';
 const q = new URLSearchParams(location.search);
 const LANG = q.get('lang');
-const lines = await (await fetch(LANG ? `./lines_${LANG}.json` : './lines.json')).json();
+const STORY = q.get('story');
+const lines = await (await fetch(STORY ? `./stories/${STORY}/lines.json` : LANG ? `./lines_${LANG}.json` : './lines.json')).json();
 const shots = {};
-for (const m of ['p01', 'p02', 'p03', 'p04', 'p05', 'p06a', 'p06b', 'p07', 'p08', 'p09', 'p10', 'p11', 'p12']) {
+if (STORY) Object.assign(shots, (await import(`./stories/${STORY}/shots.js`)).default);
+else for (const m of ['p01', 'p02', 'p03', 'p04', 'p05', 'p06a', 'p06b', 'p07', 'p08', 'p09', 'p10', 'p11', 'p12']) {
   try { Object.assign(shots, (await import(`./parts/${m}.js`)).default); } catch (e) { if (!String(e).includes('Failed to fetch')) console.log('part', m, e.message, e.stack); }
 }
 // build timeline

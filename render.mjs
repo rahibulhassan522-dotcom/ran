@@ -10,10 +10,12 @@ const [mode, ...rest] = process.argv.slice(2);
 const LANG = process.env.LANG_DUB || '';
 const SUF = LANG ? `_${LANG}` : '';
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+const STORY = process.env.STORY || '';
+const VERT = mode === 'range' || !!STORY;
+const page = await browser.newPage({ viewport: VERT ? { width: 720, height: 1280 } : { width: 1280, height: 720 } });
 page.on('console', (m) => { const t = m.text(); if (!t.includes('GL Driver')) console.log('page:', t); });
 page.on('pageerror', (e) => console.log('ERR:', e.message));
-await page.goto(`http://localhost:8123/index.html?t=0${LANG ? '&lang=' + LANG : ''}${mode === 'thumb' || mode === 'layer' ? '&thumb=1&pr=2' : ''}`);
+await page.goto(`http://localhost:8123/index.html?t=0${LANG ? '&lang=' + LANG : ''}${mode === 'thumb' || mode === 'layer' ? '&thumb=1&pr=2' : ''}${VERT ? '&w=720&h=1280&pr=1.5' : ''}${STORY ? '&story=' + STORY : ''}`);
 await page.waitForFunction(() => window.ready === true, null, { timeout: 300000 });
 const grab = async (t) => {
   const url = await page.evaluate((t) => { window.renderAt(t); return document.querySelector('canvas').toDataURL('image/png'); }, t);
@@ -21,10 +23,10 @@ const grab = async (t) => {
 };
 if (mode === 'info') {
   const tl = await page.evaluate(() => window.TL);
-  fs.writeFileSync(`timeline${SUF}.json`, JSON.stringify(tl));
+  fs.writeFileSync(STORY ? `stories/${STORY}/timeline.json` : `timeline${SUF}.json`, JSON.stringify(tl));
   console.log('total', await page.evaluate(() => window.TOTAL));
 } else if (mode === 'events') {
-  fs.writeFileSync(`events${SUF}.json`, JSON.stringify(await page.evaluate(() => window.scanEvents())));
+  fs.writeFileSync(STORY ? `stories/${STORY}/events.json` : `events${SUF}.json`, JSON.stringify(await page.evaluate(() => window.scanEvents())));
   console.log('events written');
 } else if (mode === 'thumb') {
   fs.mkdirSync('previews', { recursive: true });
@@ -39,13 +41,32 @@ if (mode === 'info') {
     if (inf) fs.writeFileSync(`previews/layer_${v}.json`, JSON.stringify(inf));
     fs.writeFileSync(`previews/layer_${v}.png`, Buffer.from(url.split(',')[1], 'base64'));
   }
+} else if (mode === 'all') {
+  // STORY=name node render.mjs all [i0 step] -> shorts/name/fNNNNN.png (whole story, portrait 1080x1920, 24 fps)
+  const [i0 = 0, step = 1] = rest; const total = await page.evaluate(() => window.TOTAL);
+  const dir = `shorts/${STORY}`; fs.mkdirSync(dir, { recursive: true });
+  const n = Math.round(total * 24); fs.writeFileSync(`${dir}/range.json`, JSON.stringify({ a: 0, b: total, n }));
+  for (let i = +i0; i < n; i += +step) {
+    const f = `${dir}/f${String(i).padStart(5, '0')}.png`; if (fs.existsSync(f)) continue;
+    fs.writeFileSync(f, await grab(i / 24));
+  }
+} else if (mode === 'range') {
+  // node render.mjs range NAME FROM_KEY TO_KEY [i0 step]  -> shorts/NAME/fNNNNN.png, 1080x1920 at 24 fps (portrait)
+  const [name, k0, k1, i0 = 0, step = 1] = rest; const tl = await page.evaluate(() => window.TL);
+  const s0 = tl.find((x) => x.key === k0), s1 = tl.find((x) => x.key === k1);
+  const a = s0.a, b = s1.a + s1.d, dir = `shorts/${name}`; fs.mkdirSync(dir, { recursive: true });
+  const n = Math.round((b - a) * 24); fs.writeFileSync(`${dir}/range.json`, JSON.stringify({ a, b, n }));
+  for (let i = +i0; i < n; i += +step) {
+    const f = `${dir}/f${String(i).padStart(5, '0')}.png`; if (fs.existsSync(f)) continue;
+    fs.writeFileSync(f, await grab(a + i / 24));
+  }
 } else if (mode === 'stills') {
-  fs.mkdirSync('previews', { recursive: true });
+  const PDIR = STORY ? `previews/${STORY}` : 'previews'; fs.mkdirSync(PDIR, { recursive: true });
   const tl = await page.evaluate(() => window.TL);
   for (const a of rest) {
     let t = +a;
     if (a.includes(':')) { const [key, frac] = a.split(':'); const s = tl.find((x) => x.key === key); t = s.a + s.d * +frac; }
-    fs.writeFileSync(`previews/${a.replace(':', '_')}.png`, await grab(t));
+    fs.writeFileSync(`${PDIR}/${a.replace(':', '_')}.png`, await grab(t));
   }
 } else if (mode === 'part') {
   const p = +rest[0], fps = +rest[1] || 24;

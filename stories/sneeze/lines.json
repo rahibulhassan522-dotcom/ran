@@ -1,0 +1,114 @@
+[
+{
+"part": 1,
+"sub": 0,
+"j": 0,
+"text": "What if every sneeze swapped you with the nearest person?",
+"file": "stories/sneeze/audio/l00.wav",
+"dur": 2.531
+},
+{
+"part": 1,
+"sub": 0,
+"j": 1,
+"text": "On the bus, your nose starts to tickle.",
+"file": "stories/sneeze/audio/l01.wav",
+"dur": 1.916
+},
+{
+"part": 1,
+"sub": 0,
+"j": 2,
+"text": "Achoo!",
+"file": "stories/sneeze/audio/l02.wav",
+"dur": 0.499
+},
+{
+"part": 1,
+"sub": 0,
+"j": 3,
+"text": "Now you're in the driver's seat. And the driver has your schoolbag.",
+"file": "stories/sneeze/audio/l03.wav",
+"dur": 3.342
+},
+{
+"part": 1,
+"sub": 0,
+"j": 4,
+"text": "Achoo! Back again.",
+"file": "stories/sneeze/audio/l04.wav",
+"dur": 1.206
+},
+{
+"part": 1,
+"sub": 0,
+"j": 5,
+"text": "In class, the chalk dust gets you.",
+"file": "stories/sneeze/audio/l05.wav",
+"dur": 2.194
+},
+{
+"part": 1,
+"sub": 0,
+"j": 6,
+"text": "Achoo!",
+"file": "stories/sneeze/audio/l06.wav",
+"dur": 0.337
+},
+{
+"part": 1,
+"sub": 0,
+"j": 7,
+"text": "Now you're at the board. And Ms. Lund is squeezed into your desk.",
+"file": "stories/sneeze/audio/l07.wav",
+"dur": 3.92
+},
+{
+"part": 1,
+"sub": 0,
+"j": 8,
+"text": "She raises her hand to ask a question.",
+"file": "stories/sneeze/audio/l08.wav",
+"dur": 2.148
+},
+{
+"part": 1,
+"sub": 0,
+"j": 9,
+"text": "At the bakery, the flour gets you.",
+"file": "stories/sneeze/audio/l09.wav",
+"dur": 1.881
+},
+{
+"part": 1,
+"sub": 0,
+"j": 10,
+"text": "Achoo!",
+"file": "stories/sneeze/audio/l10.wav",
+"dur": 0.383
+},
+{
+"part": 1,
+"sub": 0,
+"j": 11,
+"text": "Now you're behind the counter. And the baker is buying his own bread.",
+"file": "stories/sneeze/audio/l11.wav",
+"dur": 3.62
+},
+{
+"part": 1,
+"sub": 0,
+"j": 12,
+"text": "At bedtime, you sneeze next to Kip.",
+"file": "stories/sneeze/audio/l12.wav",
+"dur": 2.09
+},
+{
+"part": 1,
+"sub": 0,
+"j": 13,
+"text": "Now Kip has your homework. And you have his teddy bear.",
+"file": "stories/sneeze/audio/l13.wav",
+"dur": 2.866
+}
+]

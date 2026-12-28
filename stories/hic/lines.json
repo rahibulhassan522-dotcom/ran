@@ -1,0 +1,122 @@
+[
+{
+"part": 1,
+"sub": 0,
+"j": 0,
+"text": "What if every hiccup rewound time by three seconds?",
+"file": "stories/hic/audio/l00.wav",
+"dur": 3.007
+},
+{
+"part": 1,
+"sub": 0,
+"j": 1,
+"text": "At breakfast, you knock over your juice.",
+"file": "stories/hic/audio/l01.wav",
+"dur": 2.136
+},
+{
+"part": 1,
+"sub": 0,
+"j": 2,
+"text": "Hic.",
+"file": "stories/hic/audio/l02.wav",
+"dur": 0.29
+},
+{
+"part": 1,
+"sub": 0,
+"j": 3,
+"text": "The juice jumps back into the glass.",
+"file": "stories/hic/audio/l03.wav",
+"dur": 1.834
+},
+{
+"part": 1,
+"sub": 0,
+"j": 4,
+"text": "In class, Ms. Lund asks what seven plus five is.",
+"file": "stories/hic/audio/l04.wav",
+"dur": 4.236
+},
+{
+"part": 1,
+"sub": 0,
+"j": 5,
+"text": "\"Thirteen.\"",
+"file": "stories/hic/audio/l05.wav",
+"dur": 0.569
+},
+{
+"part": 1,
+"sub": 0,
+"j": 6,
+"text": "Hic.",
+"file": "stories/hic/audio/l06.wav",
+"dur": 0.174
+},
+{
+"part": 1,
+"sub": 0,
+"j": 7,
+"text": "\"Twelve.\" She smiles.",
+"file": "stories/hic/audio/l07.wav",
+"dur": 1.763
+},
+{
+"part": 1,
+"sub": 0,
+"j": 8,
+"text": "Then the hiccups don't stop.",
+"file": "stories/hic/audio/l08.wav",
+"dur": 1.138
+},
+{
+"part": 1,
+"sub": 0,
+"j": 9,
+"text": "Hic. Hic. Hic.",
+"file": "stories/hic/audio/l09.wav",
+"dur": 1.25
+},
+{
+"part": 1,
+"sub": 0,
+"j": 10,
+"text": "You sit down in the same chair forty times in a row.",
+"file": "stories/hic/audio/l10.wav",
+"dur": 2.624
+},
+{
+"part": 1,
+"sub": 0,
+"j": 11,
+"text": "After school, Kip sneaks up behind you.",
+"file": "stories/hic/audio/l11.wav",
+"dur": 2.31
+},
+{
+"part": 1,
+"sub": 0,
+"j": 12,
+"text": "\"Boo!\"",
+"file": "stories/hic/audio/l12.wav",
+"dur": 0.174
+},
+{
+"part": 1,
+"sub": 0,
+"j": 13,
+"text": "The hiccups stop.",
+"file": "stories/hic/audio/l13.wav",
+"dur": 0.917
+},
+{
+"part": 1,
+"sub": 0,
+"j": 14,
+"text": "But your juice goes flying. And this time, it stays on the floor.",
+"file": "stories/hic/audio/l14.wav",
+"dur": 3.853
+}
+]

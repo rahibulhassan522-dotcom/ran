@@ -3,7 +3,10 @@
 import * as THREE from 'three';
 export { THREE };
 
-export const W = 1280, H = 720;
+const QS = new URLSearchParams(location.search);
+export const W = +(QS.get('w') || 1280), H = +(QS.get('h') || 720);
+// portrait (Shorts): keep about 60% of the landscape width in view by widening the vertical fov
+export const FOVK = W < H ? (0.6 * (16 / 9)) / (W / H) : 1;
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setSize(W, H);
 renderer.setPixelRatio(+(new URLSearchParams(location.search).get('pr') || 1));

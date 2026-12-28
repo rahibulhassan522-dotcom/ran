@@ -5,3 +5,5 @@ previews/
 *.mp4
 audio/*.wav
 !audio/lines/
+shorts/
+stories/*/mix.wav

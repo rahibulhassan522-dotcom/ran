@@ -1,0 +1,114 @@
+[
+{
+"part": 1,
+"sub": 0,
+"j": 0,
+"text": "What if every time you said sorry, a flower grew on your head?",
+"file": "stories/sorry/audio/l00.wav",
+"dur": 3.39
+},
+{
+"part": 1,
+"sub": 0,
+"j": 1,
+"text": "You bump into Benno at school.",
+"file": "stories/sorry/audio/l01.wav",
+"dur": 1.602
+},
+{
+"part": 1,
+"sub": 0,
+"j": 2,
+"text": "\"Sorry!\"",
+"file": "stories/sorry/audio/l02.wav",
+"dur": 0.313
+},
+{
+"part": 1,
+"sub": 0,
+"j": 3,
+"text": "Pop. A tiny daisy.",
+"file": "stories/sorry/audio/l03.wav",
+"dur": 1.589
+},
+{
+"part": 1,
+"sub": 0,
+"j": 4,
+"text": "You step on Mom's foot. \"Sorry!\"",
+"file": "stories/sorry/audio/l04.wav",
+"dur": 2.076
+},
+{
+"part": 1,
+"sub": 0,
+"j": 5,
+"text": "Pop. A tulip.",
+"file": "stories/sorry/audio/l05.wav",
+"dur": 1.217
+},
+{
+"part": 1,
+"sub": 0,
+"j": 6,
+"text": "Soon you say sorry for everything.",
+"file": "stories/sorry/audio/l06.wav",
+"dur": 1.858
+},
+{
+"part": 1,
+"sub": 0,
+"j": 7,
+"text": "Sorry, door. Sorry, chair. Sorry, fridge.",
+"file": "stories/sorry/audio/l07.wav",
+"dur": 4.013
+},
+{
+"part": 1,
+"sub": 0,
+"j": 8,
+"text": "By Friday, your head is a garden.",
+"file": "stories/sorry/audio/l08.wav",
+"dur": 1.776
+},
+{
+"part": 1,
+"sub": 0,
+"j": 9,
+"text": "Bees follow you all the way to school.",
+"file": "stories/sorry/audio/l09.wav",
+"dur": 1.858
+},
+{
+"part": 1,
+"sub": 0,
+"j": 10,
+"text": "Then Kip scribbles on your homework.",
+"file": "stories/sorry/audio/l10.wav",
+"dur": 1.765
+},
+{
+"part": 1,
+"sub": 0,
+"j": 11,
+"text": "He looks at you. \"Sorry.\"",
+"file": "stories/sorry/audio/l11.wav",
+"dur": 1.612
+},
+{
+"part": 1,
+"sub": 0,
+"j": 12,
+"text": "Pop. One small flower grows on his head.",
+"file": "stories/sorry/audio/l12.wav",
+"dur": 2.459
+},
+{
+"part": 1,
+"sub": 0,
+"j": 13,
+"text": "He is very, very proud of it.",
+"file": "stories/sorry/audio/l13.wav",
+"dur": 1.463
+}
+]
